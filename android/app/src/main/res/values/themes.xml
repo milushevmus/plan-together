@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.PlanTogether" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">#326452</item>
+    </style>
+</resources>

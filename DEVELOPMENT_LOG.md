@@ -64,6 +64,18 @@ Next milestone: initial wireframes and contracts, then a fresh Android applicati
 - Verification: authenticated GitHub access succeeded and repository creation returned its URL. The initial commit records this planning/design baseline; application build, unit tests and device walkthrough remain pending.
 - Next action: document the concise data/catalogue contract and implement the first complete curated Android flow incrementally.
 
+## 19 October 2026 - first buildable curated Android flow
+
+- Requirements addressed: R1–R4, R6–R8, R10 and the Android portion of R11.
+- Wrote `docs/DATA_MODEL.md` before matching implementation: EUR-only integer-cent estimates, inclusive hard constraints, deterministic shared-interest/category-variety/ID ranking, persistent round snapshots and private-stage rules. Added a small local task board and technical source list.
+- Created the fresh single-module Kotlin/Compose/Material 3 application under `android/`, with Navigation Compose, a constructor-injected ViewModel/repository and Room. The full session-to-saved-checklist path is implemented using one representative Photography walk, before expanding the catalogue.
+- Persisted editable drafts, profiles, stage, candidate content, separate choices, saved content/checklist and completion. Private selection stages are never separate navigation destinations; pause/recreation/reopening gates choices behind the current person's handover.
+- Added exactly seven focused unit tests for constraints/boundaries, deterministic ranking/shortages/distinct IDs, money parsing and exact mutual intersection. No automated database, Compose UI or broad ViewModel tests were added.
+- Environment recheck: Android Studio JDK 21.0.10, Android SDK 37, installed Pixel 10 Pro AVD. The sandbox initially prevented ADB's listening socket; authorized execution outside that restriction started ADB and the emulator. Gradle 9.7.0 wrapper generated with an official SHA-256 pin. AGP 9.3.3, Kotlin/Compose compiler 2.4.20, Compose BOM 2026.09.00, Room 2.8.5 and Navigation Compose 2.10.2 are pinned; official source links and compatibility caveats are recorded in `docs/SOURCES.md`.
+- Actual checks: `:app:assembleDebug` passed; APK installed and launched. `:app:testDebugUnitTest` ran 7 tests with 0 failures/errors. Initial lint failed on `windowLightNavigationBar` requiring API 27 while minSdk is 24; removed it because Activity edge-to-edge handles system bars. The next `:app:lintDebug` passed, with dependency-update and backup-configuration warnings; subsequently clarified backup metadata.
+- Emulator walkthrough is in progress, not yet recorded as passed. Observed empty Sessions, session creation, Alex's preferences and neutral handover to Person 2. The emulator reports memory pressure and uses software graphics, making interaction checks slow.
+- Next action: finish the representative saved-plan path, expand through three demonstration candidates to the full catalogue, then complete recovery/privacy/restart checks and record results.
+
 ## Entry template
 
 - Date and task:
