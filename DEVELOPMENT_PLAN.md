@@ -1,8 +1,8 @@
 # Plan Together: development plan
 
 Prepared: 14 October 2026.
-Updated: 15 October 2026.
-Status: approved concept; initial wireframes ready; implementation handoff prepared. Application implementation has not started.
+Updated: 19 October 2026.
+Status: curated Android milestone implemented and verified on the emulator with Room and 15 templates; build, seven essential unit tests and lint pass. Backend/live AI remains the next milestone.
 Target: approximately two weeks, provisionally 28 October 2026. This is a planning target, not a confirmed university deadline. Weekly availability is not yet specified.
 
 The initial design is documented in [WIREFRAME_BRIEF.md](WIREFRAME_BRIEF.md). The new-chat implementation handoff is [BUILD_CHAT_PROMPT.md](BUILD_CHAT_PROMPT.md). Keep this development plan authoritative as implementation decisions evolve; the handoff records the starting context.
@@ -52,7 +52,7 @@ Future improvements:
 
 Time and cost values are template estimates, not guarantees of actual venue prices or travel time. The initial catalogue contains general activities rather than live businesses or invented venue details. Budget is total for two participants; currency is explicit. AI may propose wording and bounded variations but may not override estimated duration, budget bounds, exclusions, or activity intensity. New generated steps that change those facts must be rejected or replaced with the curated version.
 
-Soft preferences improve ranking; they never override hard constraints. Keep the initial ranking simple and documented: prefer templates matching both participants' interests, then variety among eligible results. Agree on the exact tie-break rule before coding and test it. Do not present a numerical ranking as an objective measure of personal enjoyment.
+Soft preferences improve ranking; they never override hard constraints. The implemented deterministic rule prefers the number of participants with matching interests, then a new primary category within that relevance tier, then total matching tags, then template ID. It is documented in [docs/DATA_MODEL.md](docs/DATA_MODEL.md) and covered by the essential matching tests. It is a presentation order, not an objective measure of enjoyment. The curated milestone explicitly supports EUR only, in integer cents, with no currency conversion; the setup labels this policy.
 
 ## Technology and architecture
 
@@ -186,12 +186,11 @@ Planned 15-minute narrative: problem/users and scope (2 min); process, wireframe
 
 - Initial wireframes exist as 18 native Miro screen frames with a linked review guide. The verified board/frame references are in `design/wireframes/miro-board.json`; the local HTML gallery is `design/wireframes/index.html`.
 - Miro prototype containers were unavailable for the organisation, so the board uses editable native shapes/text. Local HTML drafts and native Miro snapshots are design evidence, not Android source.
-- Android Studio and Android SDK are installed. Installed platform directories include Android 36; verify compatible stable dependency versions at project setup rather than selecting preview releases by default.
-- Android Studio includes JDK 21; verify its compatibility with the selected Android Gradle Plugin/Gradle combination when scaffolding.
+- Rechecked 19 October: Android Studio JDK 21.0.10, SDK 37 and Pixel 10 Pro AVD are available. The app builds, installs and launches. Pinned stable dependency versions, official sources and compatibility notes are in [docs/SOURCES.md](docs/SOURCES.md); actual checks are in [docs/VERIFICATION.md](docs/VERIFICATION.md).
 - Docker CLI is installed, but the daemon was not running during the initial check. Container verification is pending.
 - A model API key and final account limits are not yet verified. Development can proceed using the fake provider.
-- No source implementation, build, or test execution is claimed by this planning document.
-- The next chat's primary target is the complete curated Android flow. Live AI integration follows that milestone. Use BUILD_CHAT_PROMPT.md to carry the full context into the new chat.
+- The curated milestone is complete under `android/`: 15 original activities, seven passing essential logic tests and the recorded main-flow/recovery/privacy/persistence emulator walkthrough. No automated database/UI or broad ViewModel suites were added. Developer verification is not a user study; physical-device and backend evaluation remain future work.
+- Live AI integration follows the curated milestone. `BUILD_CHAT_PROMPT.md` is the preserved pre-implementation handoff; this current plan and the development log supersede its historic implementation status.
 
 ## Reference documents used for planning
 

@@ -324,7 +324,7 @@ private fun ExploreScreen(s: Session, busy: Boolean, back: () -> Unit, edit: () 
         Secondary("Edit settings or preferences", !busy, edit)
     }) {
         Heading(if (s.candidates.isEmpty()) "No activities fit\nthese settings." else "A few possibilities,\nfor both of you.",
-            "${s.first.name} + ${s.second.name} · ${s.draft.minutes} minutes available")
+            "${s.first.name} + ${s.second.name} · ${s.draft.minutes} ${if (s.draft.minutes.trim().toIntOrNull() == 1) "minute" else "minutes"} available")
         val settings = s.draft.validated()
         Text("Budget ${settings?.let { euros(it.budgetCents) } ?: "EUR —"} total · ${s.draft.setting.label}")
         when (s.eligibleCount) {

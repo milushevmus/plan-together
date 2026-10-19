@@ -11,14 +11,18 @@ Updated 19 October 2026. Keep one main implementation task in Doing.
 
 ## Doing
 
-- Complete curated Android flow: matching, handovers/private choices, Room persistence, save/checklist/reopen and essential unit tests.
+- No active implementation task. Next increment: the bounded personalisation contract and deterministic FastAPI provider.
 
 ## Review
 
-- Nothing awaiting review yet; verify the Android increment before moving it here.
+- Student review of the working curated Android demo; no usability feedback has been recorded yet.
 
 ## Done
 
 - Concept, scope, acceptance criteria and initial wireframes.
 - Private GitHub repository and pushed planning/design baseline (`5e76a2b`).
 - Concise data/catalogue/ranking contract in `DATA_MODEL.md`.
+- Fresh native Android flow with Room, eight reusable screen families, stable candidate rounds, private handovers, mutual reveal and saved checklist/completion.
+- Incremental catalogue: one representative activity → three demonstration plans → 15 templates.
+- Seven essential unit tests passing; APK builds and lint passes; requested developer emulator walkthrough completed. Evidence: `VERIFICATION.md` and `evidence/completed-plan.png`.
+- README with setup/run/test commands and architecture; source list and development log updated.

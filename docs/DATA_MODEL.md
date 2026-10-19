@@ -14,7 +14,7 @@ Stages: setup → preferences 1 → preferences handover → preferences 2 → e
 
 Templates have stable IDs, original title/description/steps, interest tags, exclusion category tags, one primary category for variety, indoor/outdoor/either setting, ordered intensity, numeric minutes and estimated **total** cost for two. All templates are EUR estimates, stored as nonnegative integer cents. EUR is visibly fixed in setup. No conversions or live price claims. Zero-cost activities assume existing materials/devices; each description states prerequisites. Estimates exclude travel and optional spending; paid templates tell users to confirm materials fit the stated estimate before starting. User budget accepts up to two decimal places, including zero, with a decimal point or comma. No floating-point money calculations.
 
-The first flow uses Photography walk, then Observation challenge and Sketch walk; expand to 15 original general templates after the complete path builds. Candidate snapshots include full template facts, steps, relevance wording and the source `Curated plan`. Saved plans copy the chosen snapshot, participant names, checklist step IDs (`template-id:step-index`), checked IDs and completion flag. Reopening never regenerates plan content.
+The catalogue grew from Photography walk to three demonstration activities (adding Observation challenge and Sketch walk), then to 15 original general templates after the complete path built. Candidate snapshots include full template facts, steps, relevance wording and the source `Curated plan`. Saved plans copy the chosen snapshot, participant names, checklist step IDs (`template-id:step-index`), checked IDs and completion flag. Reopening never regenerates plan content.
 
 ## Eligibility and ranking
 
