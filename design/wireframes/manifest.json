@@ -1,0 +1,133 @@
+{
+  "device_type": "mobile",
+  "orientation": "portrait",
+  "width": 390,
+  "height": 844,
+  "screens": [
+    {
+      "number": 1,
+      "file": "01-sessions.html",
+      "title": "Sessions"
+    },
+    {
+      "number": 2,
+      "file": "02-session-setup.html",
+      "title": "Session setup"
+    },
+    {
+      "number": 3,
+      "file": "03-alex-preferences.html",
+      "title": "Alex preferences"
+    },
+    {
+      "number": 4,
+      "file": "04-handover-preferences.html",
+      "title": "Pass to Sam for preferences"
+    },
+    {
+      "number": 5,
+      "file": "05-sam-preferences.html",
+      "title": "Sam preferences"
+    },
+    {
+      "number": 6,
+      "file": "06-suggested-plans.html",
+      "title": "Suggested plans"
+    },
+    {
+      "number": 7,
+      "file": "07-handover-alex-choices.html",
+      "title": "Pass to Alex for choices"
+    },
+    {
+      "number": 8,
+      "file": "08-alex-private-choices.html",
+      "title": "Alex private choices"
+    },
+    {
+      "number": 9,
+      "file": "09-handover-sam-choices.html",
+      "title": "Pass to Sam for choices"
+    },
+    {
+      "number": 10,
+      "file": "10-sam-private-choices.html",
+      "title": "Sam private choices"
+    },
+    {
+      "number": 11,
+      "file": "11-mutual-reveal.html",
+      "title": "Mutual favourites"
+    },
+    {
+      "number": 12,
+      "file": "12-saved-plan.html",
+      "title": "Saved plan"
+    },
+    {
+      "number": 13,
+      "file": "13-loading.html",
+      "title": "Preparing plans"
+    },
+    {
+      "number": 14,
+      "file": "14-no-eligible-plans.html",
+      "title": "No eligible plans"
+    },
+    {
+      "number": 15,
+      "file": "15-two-eligible-plans.html",
+      "title": "Only two eligible plans"
+    },
+    {
+      "number": 16,
+      "file": "16-no-mutual-favourites.html",
+      "title": "No mutual favourites"
+    },
+    {
+      "number": 17,
+      "file": "17-ai-fallback.html",
+      "title": "AI unavailable - curated plans"
+    },
+    {
+      "number": 18,
+      "file": "18-completed-plan.html",
+      "title": "Completed plan"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Setup and explore",
+      "screens": [
+        "01-sessions.html",
+        "02-session-setup.html",
+        "03-alex-preferences.html",
+        "04-handover-preferences.html",
+        "05-sam-preferences.html",
+        "06-suggested-plans.html"
+      ]
+    },
+    {
+      "name": "Private choices and shared plan",
+      "screens": [
+        "07-handover-alex-choices.html",
+        "08-alex-private-choices.html",
+        "09-handover-sam-choices.html",
+        "10-sam-private-choices.html",
+        "11-mutual-reveal.html",
+        "12-saved-plan.html"
+      ]
+    },
+    {
+      "name": "Recovery and alternate states",
+      "screens": [
+        "13-loading.html",
+        "14-no-eligible-plans.html",
+        "15-two-eligible-plans.html",
+        "16-no-mutual-favourites.html",
+        "17-ai-fallback.html",
+        "18-completed-plan.html"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<g id="screen-7" transform="translate(0,1280)" data-frame="07 Pass to Alex for choices">
+<rect data-type="frame" x="0" y="0" width="390" height="844" fill="#ffffff"/>
+<line id="s7-d0" data-type="divider" x1="0.0" y1="92.0" x2="390.0" y2="92.0" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s7-r1" x="147.0" y="218.0" width="96.0" height="96.0" rx="48" fill="#f7f7f7" stroke="#b0b0b0" stroke-width="2"/>
+<rect id="s7-r2" x="20.0" y="453.8" width="350.0" height="84.8" rx="8" fill="#f7f7f7" stroke="none"/>
+<line id="s7-d3" data-type="divider" x1="0.0" y1="735.0" x2="390.0" y2="735.0" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s7-r4" x="20.0" y="752.0" width="350.0" height="50.0" rx="26" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2"/>
+<line id="s7-d5" data-type="divider" x1="140.0" y1="822.0" x2="250.0" y2="822.0" stroke="#313131" stroke-width="4"/>
+<text id="s7-t6" x="20.0" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">9:41</text>
+<text id="s7-t7" x="339.3" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">100%</text>
+<text id="s7-t8" x="20.0" y="67.2" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a">Private choices</text>
+<text id="s7-t9" x="324.0" y="65.3" font-family="arial" font-size="12" font-weight="normal" fill="#595959">Alex first</text>
+<text id="s7-t10" x="122.3" y="178.8" font-family="arial" font-size="12" font-weight="bold" fill="#595959">HAND OVER THE PHONE</text>
+<text id="s7-t11" x="183.1" y="276.7" font-family="arial" font-size="33" font-weight="bold" fill="#1a1a1a">A</text>
+<text id="s7-t12" x="118.2" y="361.4" font-family="arial" font-size="26" font-weight="bold" fill="#1a1a1a">Pass to Alex</text>
+<text id="s7-t13" x="58.9" y="395.8" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Choose the plans you would enjoy. Sam will</text>
+<text id="s7-t14" x="55.7" y="416.1" font-family="arial" font-size="14" font-weight="normal" fill="#595959">choose afterwards without seeing your picks.</text>
+<text id="s7-t15" x="114.5" y="489.4" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Next: your private choices</text>
+<text id="s7-t16" x="101.7" y="511.8" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Tap below when Alex is ready.</text>
+<text id="s7-t17" x="125.7" y="782.4" font-family="arial" font-size="16" font-weight="bold" fill="#1a1a1a">I'm Alex, I'm ready</text>
+</g>
+<g id="screen-8" transform="translate(454,1280)" data-frame="08 Alex private choices">
+<rect data-type="frame" x="0" y="0" width="390" height="844" fill="#ffffff"/>
+<line id="s8-d0" data-type="divider" x1="0.0" y1="92.0" x2="390.0" y2="92.0" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s8-r1" x="20.0" y="226.7" width="350.0" height="138.2" rx="12" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2"/>
+<rect id="s8-r2" x="38.0" y="246.7" width="24.0" height="24.0" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect id="s8-r3" x="20.0" y="376.9" width="350.0" height="138.2" rx="12" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2"/>
+<rect id="s8-r4" x="38.0" y="396.9" width="24.0" height="24.0" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect id="s8-r5" x="20.0" y="527.0" width="350.0" height="136.2" rx="12" fill="#ffffff" stroke="#b0b0b0" stroke-width="2"/>
+<rect id="s8-r6" x="37.0" y="546.0" width="24.0" height="24.0" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<line id="s8-d7" data-type="divider" x1="0.0" y1="709.0" x2="390.0" y2="709.0" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s8-r8" x="20.0" y="752.0" width="350.0" height="50.0" rx="26" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2"/>
+<line id="s8-d9" data-type="divider" x1="140.0" y1="822.0" x2="250.0" y2="822.0" stroke="#313131" stroke-width="4"/>
+<text id="s8-t10" x="20.0" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">9:41</text>
+<text id="s8-t11" x="339.3" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">100%</text>
+<text id="s8-t12" x="20.0" y="69.1" font-family="arial" font-size="24" font-weight="bold" fill="#1a1a1a">‹</text>
+<text id="s8-t13" x="40.0" y="67.2" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a">Alex's turn</text>
+<text id="s8-t14" x="340.0" y="65.3" font-family="arial" font-size="12" font-weight="normal" fill="#595959">1 of 2</text>
+<text id="s8-t15" x="20.0" y="139.4" font-family="arial" font-size="26" font-weight="bold" fill="#1a1a1a">Alex, what would you</text>
+<text id="s8-t16" x="20.0" y="170.6" font-family="arial" font-size="26" font-weight="bold" fill="#1a1a1a">enjoy?</text>
+<text id="s8-t17" x="20.0" y="205.0" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Pick any plans you like. Sam will choose next.</text>
+<text id="s8-t18" x="43.1" y="264.9" font-family="arial" font-size="18" font-weight="normal" fill="#1a1a1a">✓</text>
+<text id="s8-t19" x="74.0" y="261.9" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a">Photography walk</text>
+<text id="s8-t20" x="74.0" y="286.0" font-family="arial" font-size="12" font-weight="normal" fill="#595959">Est. 45 min · EUR 0 total · Outdoors · Light</text>
+<text id="s8-t21" x="74.0" y="313.8" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Photograph five interesting details.</text>
+<text id="s8-t22" x="74.0" y="341.3" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">Fits Alex: photography. Sam: outdoors.</text>
+<text id="s8-t23" x="43.1" y="415.1" font-family="arial" font-size="18" font-weight="normal" fill="#1a1a1a">✓</text>
+<text id="s8-t24" x="74.0" y="412.1" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a">Observation challenge</text>
+<text id="s8-t25" x="74.0" y="436.2" font-family="arial" font-size="12" font-weight="normal" fill="#595959">Est. 30 min · EUR 0 total · Outdoors · Light</text>
+<text id="s8-t26" x="74.0" y="464.0" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Spot five details on a short walk.</text>
+<text id="s8-t27" x="74.0" y="491.5" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">Fits Alex: creativity. Sam: games.</text>
+<text id="s8-t28" x="73.0" y="561.2" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a">Sketch walk</text>
+<text id="s8-t29" x="73.0" y="585.3" font-family="arial" font-size="12" font-weight="normal" fill="#595959">Est. 40 min · EUR 0 total · Outdoors · Light</text>
+<text id="s8-t30" x="73.0" y="613.1" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Walk and sketch one detail together.</text>
+<text id="s8-t31" x="73.0" y="640.6" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">Fits Alex: creativity. Sam: outdoors.</text>
+<text id="s8-t32" x="151.6" y="736.8" font-family="arial" font-size="12" font-weight="normal" fill="#595959">2 plans selected</text>
+<text id="s8-t33" x="125.6" y="782.4" font-family="arial" font-size="16" font-weight="bold" fill="#1a1a1a">Finish my choices</text>
+</g>
+<g id="screen-9" transform="translate(908,1280)" data-frame="09 Pass to Sam for choices">
+<rect data-type="frame" x="0" y="0" width="390" height="844" fill="#ffffff"/>
+<line id="s9-d0" data-type="divider" x1="0.0" y1="92.0" x2="390.0" y2="92.0" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s9-r1" x="147.0" y="218.0" width="96.0" height="96.0" rx="48" fill="#f7f7f7" stroke="#b0b0b0" stroke-width="2"/>
+<rect id="s9-r2" x="20.0" y="453.8" width="350.0" height="84.8" rx="8" fill="#f7f7f7" stroke="none"/>
+<line id="s9-d3" data-type="divider" x1="0.0" y1="735.0" x2="390.0" y2="735.0" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s9-r4" x="20.0" y="752.0" width="350.0" height="50.0" rx="26" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2"/>
+<line id="s9-d5" data-type="divider" x1="140.0" y1="822.0" x2="250.0" y2="822.0" stroke="#313131" stroke-width="4"/>
+<text id="s9-t6" x="20.0" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">9:41</text>
+<text id="s9-t7" x="339.3" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">100%</text>
+<text id="s9-t8" x="20.0" y="67.2" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a">Private choices</text>
+<text id="s9-t9" x="319.3" y="65.3" font-family="arial" font-size="12" font-weight="normal" fill="#595959">Sam next</text>
+<text id="s9-t10" x="122.3" y="178.8" font-family="arial" font-size="12" font-weight="bold" fill="#595959">HAND OVER THE PHONE</text>
+<text id="s9-t11" x="184.0" y="276.7" font-family="arial" font-size="33" font-weight="bold" fill="#1a1a1a">S</text>
+<text id="s9-t12" x="117.7" y="361.4" font-family="arial" font-size="26" font-weight="bold" fill="#1a1a1a">Pass to Sam</text>
+<text id="s9-t13" x="58.9" y="395.8" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Alex has finished. Their choices stay hidden</text>
+<text id="s9-t14" x="133.1" y="416.1" font-family="arial" font-size="14" font-weight="normal" fill="#595959">until you both finish.</text>
+<text id="s9-t15" x="114.5" y="489.4" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Next: your private choices</text>
+<text id="s9-t16" x="100.6" y="511.8" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Tap below when Sam is ready.</text>
+<text id="s9-t17" x="125.4" y="782.4" font-family="arial" font-size="16" font-weight="bold" fill="#1a1a1a">I'm Sam, I'm ready</text>
+</g>
+<g id="screen-10" transform="translate(1362,1280)" data-frame="10 Sam private choices">
+<rect data-type="frame" x="0" y="0" width="390" height="844" fill="#ffffff"/>
+<line id="s10-d0" data-type="divider" x1="0.0" y1="92.0" x2="390.0" y2="92.0" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s10-r1" x="20.0" y="226.7" width="350.0" height="138.2" rx="12" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2"/>
+<rect id="s10-r2" x="38.0" y="246.7" width="24.0" height="24.0" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect id="s10-r3" x="20.0" y="376.9" width="350.0" height="136.2" rx="12" fill="#ffffff" stroke="#b0b0b0" stroke-width="2"/>
+<rect id="s10-r4" x="37.0" y="395.9" width="24.0" height="24.0" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect id="s10-r5" x="20.0" y="525.0" width="350.0" height="138.2" rx="12" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2"/>
+<rect id="s10-r6" x="38.0" y="545.0" width="24.0" height="24.0" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<line id="s10-d7" data-type="divider" x1="0.0" y1="709.0" x2="390.0" y2="709.0" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s10-r8" x="20.0" y="752.0" width="350.0" height="50.0" rx="26" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2"/>
+<line id="s10-d9" data-type="divider" x1="140.0" y1="822.0" x2="250.0" y2="822.0" stroke="#313131" stroke-width="4"/>
+<text id="s10-t10" x="20.0" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">9:41</text>
+<text id="s10-t11" x="339.3" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">100%</text>
+<text id="s10-t12" x="20.0" y="69.1" font-family="arial" font-size="24" font-weight="bold" fill="#1a1a1a">‹</text>
+<text id="s10-t13" x="40.0" y="67.2" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a">Sam's turn</text>
+<text id="s10-t14" x="340.0" y="65.3" font-family="arial" font-size="12" font-weight="normal" fill="#595959">2 of 2</text>
+<text id="s10-t15" x="20.0" y="139.4" font-family="arial" font-size="26" font-weight="bold" fill="#1a1a1a">Sam, what would you</text>
+<text id="s10-t16" x="20.0" y="170.6" font-family="arial" font-size="26" font-weight="bold" fill="#1a1a1a">enjoy?</text>
+<text id="s10-t17" x="20.0" y="205.0" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Your choices are independent. Pick any plans you like.</text>
+<text id="s10-t18" x="43.1" y="264.9" font-family="arial" font-size="18" font-weight="normal" fill="#1a1a1a">✓</text>
+<text id="s10-t19" x="74.0" y="261.9" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a">Photography walk</text>
+<text id="s10-t20" x="74.0" y="286.0" font-family="arial" font-size="12" font-weight="normal" fill="#595959">Est. 45 min · EUR 0 total · Outdoors · Light</text>
+<text id="s10-t21" x="74.0" y="313.8" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Photograph five interesting details.</text>
+<text id="s10-t22" x="74.0" y="341.3" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">Fits Alex: photography. Sam: outdoors.</text>
+<text id="s10-t23" x="73.0" y="411.1" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a">Observation challenge</text>
+<text id="s10-t24" x="73.0" y="435.2" font-family="arial" font-size="12" font-weight="normal" fill="#595959">Est. 30 min · EUR 0 total · Outdoors · Light</text>
+<text id="s10-t25" x="73.0" y="463.0" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Spot five details on a short walk.</text>
+<text id="s10-t26" x="73.0" y="490.5" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">Fits Alex: creativity. Sam: games.</text>
+<text id="s10-t27" x="43.1" y="563.2" font-family="arial" font-size="18" font-weight="normal" fill="#1a1a1a">✓</text>
+<text id="s10-t28" x="74.0" y="560.2" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a">Sketch walk</text>
+<text id="s10-t29" x="74.0" y="584.3" font-family="arial" font-size="12" font-weight="normal" fill="#595959">Est. 40 min · EUR 0 total · Outdoors · Light</text>
+<text id="s10-t30" x="74.0" y="612.1" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Walk and sketch one detail together.</text>
+<text id="s10-t31" x="74.0" y="639.6" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">Fits Alex: creativity. Sam: outdoors.</text>
+<text id="s10-t32" x="151.6" y="736.8" font-family="arial" font-size="12" font-weight="normal" fill="#595959">2 plans selected</text>
+<text id="s10-t33" x="135.0" y="782.4" font-family="arial" font-size="16" font-weight="bold" fill="#1a1a1a">Reveal together</text>
+</g>
+<g id="screen-11" transform="translate(1816,1280)" data-frame="11 Mutual favourites">
+<rect data-type="frame" x="0" y="0" width="390" height="844" fill="#ffffff"/>
+<line id="s11-d0" data-type="divider" x1="0.0" y1="92.0" x2="390.0" y2="92.0" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s11-r1" x="20.0" y="219.5" width="350.0" height="339.5" rx="12" fill="#ffffff" stroke="#b0b0b0" stroke-width="2"/>
+<rect id="s11-r2" x="37.0" y="236.5" width="110.1" height="28.0" rx="12" fill="#f7f7f7" stroke="#e7e7e7" stroke-width="2"/>
+<line id="s11-d3" data-type="divider" x1="37.0" y1="424.1" x2="353.0" y2="424.1" stroke="#e7e7e7" stroke-width="1"/>
+<line id="s11-d4" data-type="divider" x1="0.0" y1="675.0" x2="390.0" y2="675.0" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s11-r5" x="20.0" y="692.0" width="350.0" height="50.0" rx="26" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2"/>
+<rect id="s11-r6" x="20.0" y="752.0" width="350.0" height="50.0" rx="26" fill="#ffffff" stroke="#b0b0b0" stroke-width="2"/>
+<line id="s11-d7" data-type="divider" x1="140.0" y1="822.0" x2="250.0" y2="822.0" stroke="#313131" stroke-width="4"/>
+<text id="s11-t8" x="20.0" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">9:41</text>
+<text id="s11-t9" x="339.3" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">100%</text>
+<text id="s11-t10" x="20.0" y="69.1" font-family="arial" font-size="24" font-weight="bold" fill="#1a1a1a">‹</text>
+<text id="s11-t11" x="40.0" y="67.2" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a">Your shared choice</text>
+<text id="s11-t12" x="20.0" y="126.8" font-family="arial" font-size="12" font-weight="bold" fill="#595959">ALEX + SAM</text>
+<text id="s11-t13" x="20.0" y="163.4" font-family="arial" font-size="26" font-weight="bold" fill="#1a1a1a">You both picked this</text>
+<text id="s11-t14" x="20.0" y="197.8" font-family="arial" font-size="14" font-weight="normal" fill="#595959">One shared favourite. Take a look together.</text>
+<text id="s11-t15" x="48.0" y="254.3" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">Shared favourite</text>
+<text id="s11-t16" x="37.0" y="297.7" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a">Photography walk</text>
+<text id="s11-t17" x="37.0" y="321.8" font-family="arial" font-size="12" font-weight="normal" fill="#595959">Est. 45 min · EUR 0 total · Outdoors · Light</text>
+<text id="s11-t18" x="37.0" y="349.6" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Photograph five interesting details.</text>
+<text id="s11-t19" x="37.0" y="377.1" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">Fits Alex's photography and Sam's interest in being</text>
+<text id="s11-t20" x="37.0" y="394.5" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">outdoors.</text>
+<text id="s11-t21" x="37.0" y="457.7" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a">Your plan</text>
+<text id="s11-t22" x="37.0" y="485.7" font-family="arial" font-size="14" font-weight="normal" fill="#595959">1. Choose a familiar nearby walking area.</text>
+<text id="s11-t23" x="37.0" y="506.0" font-family="arial" font-size="14" font-weight="normal" fill="#595959">2. Find and photograph five interesting details.</text>
+<text id="s11-t24" x="37.0" y="526.3" font-family="arial" font-size="14" font-weight="normal" fill="#595959">3. Share your favourite photo with each other.</text>
+<text id="s11-t25" x="20.0" y="582.8" font-family="arial" font-size="12" font-weight="normal" fill="#595959">If several plans match, choose one together.</text>
+<text id="s11-t26" x="105.6" y="722.4" font-family="arial" font-size="16" font-weight="bold" fill="#1a1a1a">Save photography walk</text>
+<text id="s11-t27" x="142.5" y="782.4" font-family="arial" font-size="16" font-weight="bold" fill="#1a1a1a">Choose again</text>
+</g>
+<g id="screen-12" transform="translate(2270,1280)" data-frame="12 Saved plan">
+<rect data-type="frame" x="0" y="0" width="390" height="873" fill="#ffffff"/>
+<line id="s12-d0" data-type="divider" x1="0.0" y1="92.0" x2="390.0" y2="92.0" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s12-r1" x="20.0" y="116.0" width="132.8" height="28.0" rx="12" fill="#f7f7f7" stroke="#e7e7e7" stroke-width="2"/>
+<line id="s12-d2" data-type="divider" x1="20.0" y1="397.8" x2="370.0" y2="397.8" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s12-r3" x="20.0" y="356.8" width="24.0" height="24.0" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<line id="s12-d4" data-type="divider" x1="20.0" y1="454.8" x2="370.0" y2="454.8" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s12-r5" x="20.0" y="413.8" width="24.0" height="24.0" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<line id="s12-d6" data-type="divider" x1="20.0" y1="511.8" x2="370.0" y2="511.8" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s12-r7" x="20.0" y="470.8" width="24.0" height="24.0" rx="4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect id="s12-r8" x="20.0" y="575.8" width="350.0" height="84.8" rx="8" fill="#f7f7f7" stroke="none"/>
+<line id="s12-d9" data-type="divider" x1="0.0" y1="703.9" x2="390.0" y2="703.9" stroke="#e7e7e7" stroke-width="1"/>
+<rect id="s12-r10" x="20.0" y="720.9" width="350.0" height="50.0" rx="26" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2"/>
+<rect id="s12-r11" x="20.0" y="780.9" width="350.0" height="50.0" rx="26" fill="#ffffff" stroke="#b0b0b0" stroke-width="2"/>
+<line id="s12-d12" data-type="divider" x1="140.0" y1="850.9" x2="250.0" y2="850.9" stroke="#313131" stroke-width="4"/>
+<text id="s12-t13" x="20.0" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">9:41</text>
+<text id="s12-t14" x="339.3" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">100%</text>
+<text id="s12-t15" x="20.0" y="69.1" font-family="arial" font-size="24" font-weight="bold" fill="#1a1a1a">‹</text>
+<text id="s12-t16" x="40.0" y="67.2" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a">Saved plan</text>
+<text id="s12-t17" x="31.0" y="133.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a">Saved on this device</text>
+<text id="s12-t18" x="20.0" y="183.4" font-family="arial" font-size="26" font-weight="bold" fill="#1a1a1a">Photography walk</text>
+<text id="s12-t19" x="20.0" y="218.8" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Alex + Sam</text>
+<text id="s12-t20" x="20.0" y="241.2" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Est. 45 min · EUR 0 total · Outdoors · Light</text>
+<text id="s12-t21" x="20.0" y="278.6" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Photograph five interesting details.</text>
+<text id="s12-t22" x="20.0" y="325.5" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a">Your checklist</text>
+<text id="s12-t23" x="25.1" y="374.9" font-family="arial" font-size="18" font-weight="normal" fill="#1a1a1a">✓</text>
+<text id="s12-t24" x="56.0" y="371.4" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a">Choose a familiar nearby walking area.</text>
+<text id="s12-t25" x="56.0" y="428.4" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a">Find and photograph five interesting details.</text>
+<text id="s12-t26" x="56.0" y="485.4" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a">Share your favourite photo with each other.</text>
+<text id="s12-t27" x="20.0" y="540.4" font-family="arial" font-size="14" font-weight="normal" fill="#595959">1 of 3 steps checked</text>
+<text id="s12-t28" x="40.0" y="611.4" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Your checklist is saved as you go.</text>
+<text id="s12-t29" x="40.0" y="633.8" font-family="arial" font-size="14" font-weight="normal" fill="#595959">Reopen this plan from Sessions.</text>
+<text id="s12-t30" x="20.0" y="682.3" font-family="arial" font-size="12" font-weight="normal" fill="#595959">Source: Curated plan. Time and cost are estimates.</text>
+<text id="s12-t31" x="134.1" y="751.3" font-family="arial" font-size="16" font-weight="bold" fill="#1a1a1a">Mark completed</text>
+<text id="s12-t32" x="129.6" y="811.3" font-family="arial" font-size="16" font-weight="bold" fill="#1a1a1a">Back to sessions</text>
+</g>
+</svg>

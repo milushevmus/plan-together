@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<g id="screen-1" transform="translate(0,0)" data-frame="01 Sessions" data-miro-id="3458764687300423482">
+<rect data-type="frame" x="0" y="0" width="390" height="844" fill="#ffffff" />
+<line id="s1-d0" data-type="divider" x1="0.0" y1="92.0" x2="390.0" y2="92.0" stroke="#e7e7e7" stroke-width="1" data-miro-id="3458764687300423490" />
+<rect id="s1-r1" x="20.0" y="195.5" width="350.0" height="69.2" rx="8" fill="#f7f7f7" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423491" />
+<rect id="s1-r2" x="20.0" y="321.2" width="350.0" height="116.5" rx="12" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423493" />
+<rect id="s1-r3" x="37.0" y="392.7" width="139.4" height="28.0" rx="12" fill="#f7f7f7" stroke="#e7e7e7" stroke-width="2" data-miro-id="3458764687300423494" />
+<rect id="s1-r4" x="20.0" y="494.2" width="350.0" height="116.5" rx="12" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423495" />
+<rect id="s1-r5" x="37.0" y="565.7" width="176.8" height="28.0" rx="12" fill="#f7f7f7" stroke="#e7e7e7" stroke-width="2" data-miro-id="3458764687300423496" />
+<line id="s1-d6" data-type="divider" x1="0.0" y1="735.0" x2="390.0" y2="735.0" stroke="#e7e7e7" stroke-width="1" data-miro-id="3458764687300423497" />
+<rect id="s1-r7" x="20.0" y="752.0" width="350.0" height="50.0" rx="26" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2" data-miro-id="3458764687300423498" />
+<line id="s1-d8" data-type="divider" x1="140.0" y1="822.0" x2="250.0" y2="822.0" stroke="#313131" stroke-width="4" data-miro-id="3458764687300423499" />
+<text id="s1-t9" x="20.0" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423500">9:41</text>
+<text id="s1-t10" data-miro-id="3458764687300423501" x="340.24" y="10.2" fill="#1a1a1a" font-family="arial" font-size="12" data-width="35" data-height="34" text-anchor="start">100%</text>
+<text id="s1-t11" x="20.0" y="67.2" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423502">Plan Together</text>
+<text id="s1-t12" x="20.0" y="139.4" font-family="arial" font-size="26" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423503">Find a plan you both like</text>
+<text id="s1-t13" x="20.0" y="173.8" font-family="arial" font-size="14" font-weight="normal" fill="#595959" data-miro-id="3458764687300423504">Two people. One phone. A little time together.</text>
+<text id="s1-t14" data-miro-id="3458764687300423505" x="34.79" y="213.9" fill="#1a1a1a" font-family="arial" font-size="14" data-width="266" data-height="40" text-anchor="start">Choose privately, then reveal your</text>
+<text id="s1-t15" x="35.0" y="243.7" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423506">shared favourites.</text>
+<text id="s1-t16" data-miro-id="3458764687300423507" x="20.0535" y="294" fill="#1a1a1a" font-family="arial" font-size="18" font-weight="bold" data-width="163" data-height="51" text-anchor="start">Active sessions</text>
+<text id="s1-t17" x="37.0" y="355.4" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423508">Alex + Sam</text>
+<text id="s1-t18" x="37.0" y="379.5" font-family="arial" font-size="12" font-weight="normal" fill="#595959" data-miro-id="3458764687300423509">60 min · EUR 0 total · Outdoors</text>
+<text id="s1-t19" x="48.0" y="410.5" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423510">Draft · Continue setup</text>
+<text id="s1-t20" x="20.0" y="478.9" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423513">Saved plans</text>
+<text id="s1-t21" x="37.0" y="528.4" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423514">Photography walk</text>
+<text id="s1-t22" x="37.0" y="552.5" font-family="arial" font-size="12" font-weight="normal" fill="#595959" data-miro-id="3458764687300423515">Alex + Sam · Est. 45 min</text>
+<text id="s1-t23" x="48.0" y="583.5" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423516">Saved · 1 of 3 steps checked</text>
+<text id="s1-t24" x="20.0" y="634.5" font-family="arial" font-size="12" font-weight="normal" fill="#595959" data-miro-id="3458764687300423517">Your sessions and saved plans stay on this device.</text>
+<text id="s1-t25" x="146.5" y="782.4" font-family="arial" font-size="16" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423518">New session</text>
+</g>
+<g id="screen-2" transform="translate(454,0)" data-frame="02 Session setup" data-miro-id="3458764687300423483">
+<rect data-type="frame" x="0" y="0" width="390" height="844" fill="#ffffff" />
+<line id="s2-d0" data-type="divider" x1="0.0" y1="92.0" x2="390.0" y2="92.0" stroke="#e7e7e7" stroke-width="1" data-miro-id="3458764687300423519" />
+<rect id="s2-r1" x="20.0" y="252.7" width="350.0" height="55.0" rx="8" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423520" />
+<rect id="s2-r2" x="20.0" y="317.7" width="41.6" height="39.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423521" />
+<rect id="s2-r3" x="71.6" y="317.7" width="56.2" height="39.0" rx="20" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2" data-miro-id="3458764687300423522" />
+<rect id="s2-r4" x="137.8" y="317.7" width="41.6" height="39.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423523" />
+<rect id="s2-r5" x="20.0" y="406.7" width="238.0" height="55.0" rx="8" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423524" />
+<rect id="s2-r6" x="270.0" y="406.7" width="100.0" height="55.0" rx="8" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423525" />
+<rect id="s2-r7" x="20.0" y="539.1" width="72.7" height="39.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423526" />
+<rect id="s2-r8" x="102.7" y="539.1" width="103.6" height="39.0" rx="20" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2" data-miro-id="3458764687300423527" />
+<rect id="s2-r9" x="216.3" y="539.1" width="62.6" height="39.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423528" />
+<rect id="s2-r10" x="20.0" y="610.1" width="350.0" height="84.8" rx="8" fill="#f7f7f7" stroke="none" data-miro-id="3458764687300423529" />
+<line id="s2-d11" data-type="divider" x1="0.0" y1="735.0" x2="390.0" y2="735.0" stroke="#e7e7e7" stroke-width="1" data-miro-id="3458764687300423530" />
+<rect id="s2-r12" x="20.0" y="752.0" width="350.0" height="50.0" rx="26" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2" data-miro-id="3458764687300423531" />
+<line id="s2-d13" data-type="divider" x1="140.0" y1="822.0" x2="250.0" y2="822.0" stroke="#313131" stroke-width="4" data-miro-id="3458764687300423532" />
+<text id="s2-t14" x="20.0" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423533">9:41</text>
+<text id="s2-t15" data-miro-id="3458764687300423534" x="340.24" y="10.2" fill="#1a1a1a" font-family="arial" font-size="12" data-width="35" data-height="34" text-anchor="start">100%</text>
+<text id="s2-t16" x="20.0" y="69.1" font-family="arial" font-size="24" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423535">‹</text>
+<text id="s2-t17" x="40.0" y="67.2" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423536">New session</text>
+<text id="s2-t18" x="340.0" y="65.3" font-family="arial" font-size="12" font-weight="normal" fill="#595959" data-miro-id="3458764687300423537">1 of 3</text>
+<text id="s2-t19" data-miro-id="3458764687300423538" x="20.2719999999999" y="121.1" fill="#1a1a1a" font-family="arial" font-size="26" font-weight="bold" data-width="242" data-height="73" text-anchor="start">What works for</text>
+<text id="s2-t20" data-miro-id="3458764687300423539" x="19.852" y="170.3" fill="#1a1a1a" font-family="arial" font-size="26" font-weight="bold" data-width="188" data-height="37" text-anchor="start">both of you?</text>
+<text id="s2-t21" x="20.0" y="205.0" font-family="arial" font-size="14" font-weight="normal" fill="#595959" data-miro-id="3458764687300423540">Start with your shared time and budget.</text>
+<text id="s2-t22" x="20.0" y="239.3" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423541">Available time, in minutes</text>
+<text id="s2-t23" data-miro-id="3458764687300423542" x="37" y="286.5" fill="#1a1a1a" font-family="arial" font-size="18" data-width="31" data-height="26" text-anchor="start">60</text>
+<text id="s2-t24" x="33.0" y="341.3" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423543">30</text>
+<text id="s2-t25" x="84.6" y="342.3" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423544">✓ 60</text>
+<text id="s2-t26" x="150.8" y="341.3" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423545">90</text>
+<text id="s2-t27" x="20.0" y="393.3" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423546">Total budget for two</text>
+<text id="s2-t28" data-miro-id="3458764687300423547" x="37" y="440.5" fill="#1a1a1a" font-family="arial" font-size="18" data-width="31" data-height="26" text-anchor="start">0</text>
+<text id="s2-t29" x="270.0" y="393.3" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423548">Currency</text>
+<text id="s2-t30" data-miro-id="3458764687300423549" x="286.83" y="440.5" fill="#1a1a1a" font-family="arial" font-size="18" data-width="43" data-height="26" text-anchor="start">EUR</text>
+<text id="s2-t31" x="20.0" y="483.5" font-family="arial" font-size="12" font-weight="normal" fill="#595959" data-miro-id="3458764687300423550">This is the total amount for both people.</text>
+<text id="s2-t32" data-miro-id="3458764687300423553" x="20.0905" y="525.5" fill="#1a1a1a" font-family="arial" font-size="14" font-weight="bold" data-width="62" data-height="40" text-anchor="start">Setting</text>
+<text id="s2-t33" data-miro-id="3458764687300423554" x="32.92" y="563.5" fill="#1a1a1a" font-family="arial" font-size="14" data-width="57" data-height="20" text-anchor="start">Indoors</text>
+<text id="s2-t34" x="115.7" y="563.7" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423556">✓ Outdoors</text>
+<text id="s2-t35" data-miro-id="3458764687300423557" x="229.07" y="563.5" fill="#1a1a1a" font-family="arial" font-size="14" data-width="51" data-height="20" text-anchor="start">Either</text>
+<text id="s2-t36" data-miro-id="3458764687300423558" x="39.61" y="645.5" fill="#595959" font-family="arial" font-size="14" data-width="229" data-height="20" text-anchor="start">Time and cost are estimates.</text>
+<text id="s2-t37" data-miro-id="3458764687300423559" x="39.76" y="657.9" fill="#595959" font-family="arial" font-size="14" data-width="208" data-height="40" text-anchor="start">Plans must fit your limits.</text>
+<text id="s2-t38" x="160.3" y="782.4" font-family="arial" font-size="16" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423560">Continue</text>
+</g>
+<g id="screen-3" transform="translate(908,0)" data-frame="03 Alex preferences" data-miro-id="3458764687300423484">
+<rect data-type="frame" x="0" y="0" width="390" height="844" fill="#ffffff" />
+<line id="s3-d0" data-type="divider" x1="0.0" y1="92.0" x2="390.0" y2="92.0" stroke="#e7e7e7" stroke-width="1" data-miro-id="3458764687300423561" />
+<rect id="s3-r1" x="20.0" y="245.5" width="350.0" height="55.0" rx="8" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423562" />
+<rect id="s3-r2" x="20.0" y="350.5" width="126.9" height="39.0" rx="20" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2" data-miro-id="3458764687300423563" />
+<rect id="s3-r3" x="156.9" y="350.5" width="83.6" height="39.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423564" />
+<rect id="s3-r4" x="250.5" y="350.5" width="104.4" height="39.0" rx="20" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2" data-miro-id="3458764687300423565" />
+<rect id="s3-r5" x="20.0" y="399.5" width="71.1" height="38.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423566" />
+<rect id="s3-r6" x="101.1" y="399.5" width="57.9" height="38.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423567" />
+<rect id="s3-r7" x="169.0" y="399.5" width="62.6" height="38.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423568" />
+<rect id="s3-r8" x="20.0" y="487.5" width="74.8" height="39.0" rx="20" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2" data-miro-id="3458764687300423569" />
+<rect id="s3-r9" x="104.8" y="487.5" width="85.2" height="39.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423570" />
+<rect id="s3-r10" x="200.0" y="487.5" width="85.2" height="39.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423571" />
+<rect id="s3-r11" x="20.0" y="576.5" width="77.4" height="38.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423572" />
+<rect id="s3-r12" x="107.4" y="576.5" width="66.5" height="38.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423573" />
+<rect id="s3-r13" x="183.8" y="576.5" width="73.5" height="38.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423574" />
+<rect id="s3-r14" x="267.3" y="576.5" width="63.3" height="38.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423575" />
+<line id="s3-d15" data-type="divider" x1="0.0" y1="735.0" x2="390.0" y2="735.0" stroke="#e7e7e7" stroke-width="1" data-miro-id="3458764687300423578" />
+<rect id="s3-r16" x="20.0" y="752.0" width="350.0" height="50.0" rx="26" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2" data-miro-id="3458764687300423579" />
+<line id="s3-d17" data-type="divider" x1="140.0" y1="822.0" x2="250.0" y2="822.0" stroke="#313131" stroke-width="4" data-miro-id="3458764687300423580" />
+<text id="s3-t18" x="20.0" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423582">9:41</text>
+<text id="s3-t19" data-miro-id="3458764687300423583" x="340.24" y="10.2" fill="#1a1a1a" font-family="arial" font-size="12" data-width="35" data-height="34" text-anchor="start">100%</text>
+<text id="s3-t20" x="20.0" y="69.1" font-family="arial" font-size="24" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423584">‹</text>
+<text id="s3-t21" data-miro-id="3458764687300423585" x="40.2045000000001" y="67.3" fill="#1a1a1a" font-family="arial" font-size="18" font-weight="bold" data-width="185" data-height="51" text-anchor="start">Your preferences</text>
+<text id="s3-t22" x="340.0" y="65.3" font-family="arial" font-size="12" font-weight="normal" fill="#595959" data-miro-id="3458764687300423586">2 of 3</text>
+<text id="s3-t23" x="20.0" y="126.8" font-family="arial" font-size="12" font-weight="bold" fill="#595959" data-miro-id="3458764687300423587">GET TO KNOW EACH PERSON</text>
+<text id="s3-t24" x="20.0" y="163.4" font-family="arial" font-size="26" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423588">Alex's preferences</text>
+<text id="s3-t25" x="20.0" y="197.8" font-family="arial" font-size="14" font-weight="normal" fill="#595959" data-miro-id="3458764687300423589">Choose what you enjoy and what to avoid.</text>
+<text id="s3-t26" x="20.0" y="232.1" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423590">Display name</text>
+<text id="s3-t27" data-miro-id="3458764687300423591" x="36.83" y="279.3" fill="#1a1a1a" font-family="arial" font-size="18" data-width="43" data-height="26" text-anchor="start">Alex</text>
+<text id="s3-t28" x="20.0" y="337.1" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423592">Interests</text>
+<text id="s3-t29" x="33.0" y="375.1" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423593">✓ Photography</text>
+<text id="s3-t30" x="169.9" y="374.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423594">Outdoors</text>
+<text id="s3-t31" x="263.5" y="375.1" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423595">✓ Creativity</text>
+<text id="s3-t32" x="33.0" y="423.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423598">Games</text>
+<text id="s3-t33" x="114.1" y="423.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423599">Food</text>
+<text id="s3-t34" x="182.0" y="423.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423600">Music</text>
+<text id="s3-t35" x="20.0" y="474.1" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423604">Maximum activity intensity</text>
+<text id="s3-t36" x="33.0" y="512.1" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423605">✓ Light</text>
+<text id="s3-t37" x="117.8" y="511.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423606">Moderate</text>
+<text id="s3-t38" x="213.0" y="511.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423607">Energetic</text>
+<text id="s3-t39" x="20.0" y="563.1" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423608">Activity categories to avoid</text>
+<text id="s3-t40" x="33.0" y="600.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423609">Cooking</text>
+<text id="s3-t41" x="120.4" y="600.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423610">Sports</text>
+<text id="s3-t42" x="196.8" y="600.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423611">Crowds</text>
+<text id="s3-t43" x="280.3" y="600.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423612">Crafts</text>
+<text id="s3-t44" data-miro-id="3458764687300423613" x="20.3599999999999" y="636.2" fill="#595959" font-family="arial" font-size="12" data-width="220" data-height="17" text-anchor="start">Avoided categories never appear.</text>
+<text id="s3-t45" x="103.5" y="782.4" font-family="arial" font-size="16" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423615">Save Alex's preferences</text>
+</g>
+<g id="screen-4" transform="translate(1362,0)" data-frame="04 Pass to Sam for preferences" data-miro-id="3458764687300423485">
+<rect data-type="frame" x="0" y="0" width="390" height="844" fill="#ffffff" />
+<line id="s4-d0" data-type="divider" x1="0.0" y1="92.0" x2="390.0" y2="92.0" stroke="#e7e7e7" stroke-width="1" data-miro-id="3458764687300423616" />
+<rect id="s4-r1" x="147.0" y="218.0" width="96.0" height="96.0" rx="48" fill="#f7f7f7" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423617" />
+<rect id="s4-r2" x="20.0" y="453.8" width="350.0" height="84.8" rx="8" fill="#f7f7f7" stroke="none" data-miro-id="3458764687300423618" />
+<line id="s4-d3" data-type="divider" x1="0.0" y1="735.0" x2="390.0" y2="735.0" stroke="#e7e7e7" stroke-width="1" data-miro-id="3458764687300423619" />
+<rect id="s4-r4" x="20.0" y="752.0" width="350.0" height="50.0" rx="26" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2" data-miro-id="3458764687300423620" />
+<line id="s4-d5" data-type="divider" x1="140.0" y1="822.0" x2="250.0" y2="822.0" stroke="#313131" stroke-width="4" data-miro-id="3458764687300423621" />
+<text id="s4-t6" x="20.0" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423622">9:41</text>
+<text id="s4-t7" data-miro-id="3458764687300423624" x="340.24" y="10.2" fill="#1a1a1a" font-family="arial" font-size="12" data-width="35" data-height="34" text-anchor="start">100%</text>
+<text id="s4-t8" data-miro-id="3458764687300423625" x="20.2045000000001" y="67.3" fill="#1a1a1a" font-family="arial" font-size="18" font-weight="bold" data-width="185" data-height="51" text-anchor="start">Your preferences</text>
+<text id="s4-t9" x="340.0" y="65.3" font-family="arial" font-size="12" font-weight="normal" fill="#595959" data-miro-id="3458764687300423628">2 of 3</text>
+<text id="s4-t10" x="122.3" y="178.8" font-family="arial" font-size="12" font-weight="bold" fill="#595959" data-miro-id="3458764687300423630">HAND OVER THE PHONE</text>
+<text id="s4-t11" x="184.0" y="276.7" font-family="arial" font-size="33" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423631">S</text>
+<text id="s4-t12" data-miro-id="3458764687300423632" x="99.7629999999999" y="361.1" fill="#1a1a1a" font-family="arial" font-size="26" font-weight="bold" data-width="191" data-height="37" text-anchor="start">Pass to Sam</text>
+<text id="s4-t13" data-miro-id="3458764687300423633" x="81.27" y="385.6" fill="#595959" font-family="arial" font-size="14" data-width="227" data-height="40" text-anchor="start">Sam adds their interests and</text>
+<text id="s4-t14" x="177.1" y="416.1" font-family="arial" font-size="14" font-weight="normal" fill="#595959" data-miro-id="3458764687300423634">limits.</text>
+<text id="s4-t15" x="124.2" y="489.4" font-family="arial" font-size="14" font-weight="normal" fill="#595959" data-miro-id="3458764687300423635">Next: your preferences</text>
+<text id="s4-t16" x="100.6" y="511.8" font-family="arial" font-size="14" font-weight="normal" fill="#595959" data-miro-id="3458764687300423636">Tap below when Sam is ready.</text>
+<text id="s4-t17" x="125.4" y="782.4" font-family="arial" font-size="16" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423637">I'm Sam, I'm ready</text>
+</g>
+<g id="screen-5" transform="translate(1816,0)" data-frame="05 Sam preferences" data-miro-id="3458764687300423486">
+<rect data-type="frame" x="0" y="0" width="390" height="844" fill="#ffffff" />
+<line id="s5-d0" data-type="divider" x1="0.0" y1="92.0" x2="390.0" y2="92.0" stroke="#e7e7e7" stroke-width="1" data-miro-id="3458764687300423638" />
+<rect id="s5-r1" x="20.0" y="245.5" width="350.0" height="55.0" rx="8" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423639" />
+<rect id="s5-r2" x="20.0" y="350.5" width="105.4" height="39.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423640" />
+<rect id="s5-r3" x="135.4" y="350.5" width="103.6" height="39.0" rx="20" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2" data-miro-id="3458764687300423641" />
+<rect id="s5-r4" x="249.0" y="350.5" width="84.4" height="39.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423642" />
+<rect id="s5-r5" x="20.0" y="399.5" width="87.3" height="39.0" rx="20" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2" data-miro-id="3458764687300423643" />
+<rect id="s5-r6" x="117.3" y="399.5" width="57.9" height="39.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423644" />
+<rect id="s5-r7" x="185.2" y="399.5" width="62.6" height="39.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423645" />
+<rect id="s5-r8" x="20.0" y="488.5" width="74.8" height="39.0" rx="20" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2" data-miro-id="3458764687300423646" />
+<rect id="s5-r9" x="104.8" y="488.5" width="85.2" height="39.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423647" />
+<rect id="s5-r10" x="200.0" y="488.5" width="85.2" height="39.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423648" />
+<rect id="s5-r11" x="20.0" y="577.5" width="77.4" height="38.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423651" />
+<rect id="s5-r12" x="107.4" y="577.5" width="66.5" height="38.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423653" />
+<rect id="s5-r13" x="183.8" y="577.5" width="73.5" height="38.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423654" />
+<rect id="s5-r14" x="267.3" y="577.5" width="63.3" height="38.0" rx="20" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423655" />
+<line id="s5-d15" data-type="divider" x1="0.0" y1="735.0" x2="390.0" y2="735.0" stroke="#e7e7e7" stroke-width="1" data-miro-id="3458764687300423656" />
+<rect id="s5-r16" x="20.0" y="752.0" width="350.0" height="50.0" rx="26" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2" data-miro-id="3458764687300423657" />
+<line id="s5-d17" data-type="divider" x1="140.0" y1="822.0" x2="250.0" y2="822.0" stroke="#313131" stroke-width="4" data-miro-id="3458764687300423660" />
+<text id="s5-t18" x="20.0" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423661">9:41</text>
+<text id="s5-t19" data-miro-id="3458764687300423662" x="340.24" y="10.2" fill="#1a1a1a" font-family="arial" font-size="12" data-width="35" data-height="34" text-anchor="start">100%</text>
+<text id="s5-t20" x="20.0" y="69.1" font-family="arial" font-size="24" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423663">‹</text>
+<text id="s5-t21" data-miro-id="3458764687300423664" x="40.2045000000001" y="67.3" fill="#1a1a1a" font-family="arial" font-size="18" font-weight="bold" data-width="185" data-height="51" text-anchor="start">Your preferences</text>
+<text id="s5-t22" x="340.0" y="65.3" font-family="arial" font-size="12" font-weight="normal" fill="#595959" data-miro-id="3458764687300423666">3 of 3</text>
+<text id="s5-t23" x="20.0" y="126.8" font-family="arial" font-size="12" font-weight="bold" fill="#595959" data-miro-id="3458764687300423667">GET TO KNOW EACH PERSON</text>
+<text id="s5-t24" x="20.0" y="163.4" font-family="arial" font-size="26" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423668">Sam's preferences</text>
+<text id="s5-t25" x="20.0" y="197.8" font-family="arial" font-size="14" font-weight="normal" fill="#595959" data-miro-id="3458764687300423669">Choose what you enjoy and what to avoid.</text>
+<text id="s5-t26" x="20.0" y="232.1" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423670">Display name</text>
+<text id="s5-t27" data-miro-id="3458764687300423671" x="37.1900000000001" y="266.8" fill="#1a1a1a" font-family="arial" font-size="18" data-width="43" data-height="51" text-anchor="start">Sam</text>
+<text id="s5-t28" x="20.0" y="337.1" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423672">Interests</text>
+<text id="s5-t29" x="33.0" y="374.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423673">Photography</text>
+<text id="s5-t30" x="148.4" y="375.1" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423674">✓ Outdoors</text>
+<text id="s5-t31" x="262.0" y="374.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423679">Creativity</text>
+<text id="s5-t32" x="33.0" y="424.1" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423680">✓ Games</text>
+<text id="s5-t33" x="130.3" y="423.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423681">Food</text>
+<text id="s5-t34" x="198.2" y="423.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423682">Music</text>
+<text id="s5-t35" x="20.0" y="475.1" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423683">Maximum activity intensity</text>
+<text id="s5-t36" x="33.0" y="513.1" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423684">✓ Light</text>
+<text id="s5-t37" x="117.8" y="512.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423685">Moderate</text>
+<text id="s5-t38" x="213.0" y="512.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423686">Energetic</text>
+<text id="s5-t39" x="20.0" y="564.1" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423687">Activity categories to avoid</text>
+<text id="s5-t40" x="33.0" y="601.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423688">Cooking</text>
+<text id="s5-t41" x="120.4" y="601.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423689">Sports</text>
+<text id="s5-t42" x="196.8" y="601.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423690">Crowds</text>
+<text id="s5-t43" x="280.3" y="601.1" font-family="arial" font-size="14" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423691">Crafts</text>
+<text id="s5-t44" data-miro-id="3458764687300423692" x="20.3599999999999" y="637.2" fill="#595959" font-family="arial" font-size="12" data-width="220" data-height="17" text-anchor="start">Avoided categories never appear.</text>
+<text id="s5-t45" x="139.9" y="782.4" font-family="arial" font-size="16" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423693">Find our plans</text>
+</g>
+<g id="screen-6" transform="translate(2270,0)" data-frame="06 Suggested plans" data-miro-id="3458764687300423487">
+<rect data-type="frame" x="0" y="0" width="390" height="905" fill="#ffffff" />
+<line id="s6-d0" data-type="divider" x1="0.0" y1="92.0" x2="390.0" y2="92.0" stroke="#e7e7e7" stroke-width="1" data-miro-id="3458764687300423694" />
+<rect id="s6-r1" x="20.0" y="181.6" width="96.7" height="33.2" rx="12" fill="#f7f7f7" stroke="#e7e7e7" stroke-width="2" data-miro-id="3458764687300423695" />
+<rect id="s6-r2" x="20.0" y="230.8" width="350.0" height="162.2" rx="12" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423696" />
+<rect id="s6-r3" x="20.0" y="405.0" width="350.0" height="162.2" rx="12" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423697" />
+<rect id="s6-r4" x="20.0" y="579.1" width="350.0" height="162.2" rx="12" fill="#ffffff" stroke="#b0b0b0" stroke-width="2" data-miro-id="3458764687300423698" />
+<line id="s6-d5" data-type="divider" x1="0.0" y1="769.3" x2="390.0" y2="769.3" stroke="#e7e7e7" stroke-width="1" data-miro-id="3458764687300423701" />
+<rect id="s6-r6" x="20.0" y="812.3" width="350.0" height="50.0" rx="26" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="2" data-miro-id="3458764687300423703" />
+<line id="s6-d7" data-type="divider" x1="140.0" y1="882.3" x2="250.0" y2="882.3" stroke="#313131" stroke-width="4" data-miro-id="3458764687300423704" />
+<text id="s6-t8" x="20.0" y="18.8" font-family="arial" font-size="12" font-weight="normal" fill="#1a1a1a" data-miro-id="3458764687300423705">9:41</text>
+<text id="s6-t9" data-miro-id="3458764687300423706" x="340.24" y="10.2" fill="#1a1a1a" font-family="arial" font-size="12" data-width="35" data-height="34" text-anchor="start">100%</text>
+<text id="s6-t10" x="20.0" y="69.1" font-family="arial" font-size="24" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423707">‹</text>
+<text id="s6-t11" x="40.0" y="67.2" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423708">Explore together</text>
+<text id="s6-t12" x="20.0" y="139.4" font-family="arial" font-size="26" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423709">Three plans for you</text>
+<text id="s6-t13" x="20.0" y="174.8" font-family="arial" font-size="14" font-weight="normal" fill="#595959" data-miro-id="3458764687300423710">Alex + Sam · 60 min · EUR 0 total · Outdoors</text>
+<text id="s6-t14" x="31.0" y="201.4" font-family="arial" font-size="12" font-weight="normal" fill="#595959" data-miro-id="3458764687300423711">Curated plans</text>
+<text id="s6-t15" x="37.0" y="265.0" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423712">Photography walk</text>
+<text id="s6-t16" x="37.0" y="289.1" font-family="arial" font-size="12" font-weight="normal" fill="#595959" data-miro-id="3458764687300423713">Est. 45 min · EUR 0 total · Outdoors · Light</text>
+<text id="s6-t17" data-miro-id="3458764687300423714" x="37.3499999999999" y="316.7" fill="#595959" font-family="arial" font-size="14" data-width="280" data-height="20" text-anchor="start">Photograph five interesting details.</text>
+<text id="s6-t18" data-miro-id="3458764687300423715" x="37.0599999999999" y="344.3" fill="#1a1a1a" font-family="arial" font-size="12" data-width="260" data-height="17" text-anchor="start">Fits Alex: photography. Sam: outdoors.</text>
+<text id="s6-t19" data-miro-id="3458764687300423716" x="36.9965000000002" y="373.4" fill="#1a1a1a" font-family="arial" font-size="14" font-weight="bold" data-width="91" data-height="20" text-anchor="start">View steps</text>
+<text id="s6-t20" x="37.0" y="439.2" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423717">Observation challenge</text>
+<text id="s6-t21" x="37.0" y="463.3" font-family="arial" font-size="12" font-weight="normal" fill="#595959" data-miro-id="3458764687300423718">Est. 30 min · EUR 0 total · Outdoors · Light</text>
+<text id="s6-t22" data-miro-id="3458764687300423719" x="36.6300000000001" y="490.9" fill="#595959" font-family="arial" font-size="14" data-width="260" data-height="20" text-anchor="start">Spot five details on a short walk.</text>
+<text id="s6-t23" data-miro-id="3458764687300423720" x="37.0999999999999" y="518.4" fill="#1a1a1a" font-family="arial" font-size="12" data-width="228" data-height="17" text-anchor="start">Fits Alex: creativity. Sam: games.</text>
+<text id="s6-t24" data-miro-id="3458764687300423721" x="36.9965000000002" y="547.5" fill="#1a1a1a" font-family="arial" font-size="14" font-weight="bold" data-width="91" data-height="20" text-anchor="start">View steps</text>
+<text id="s6-t25" x="37.0" y="613.3" font-family="arial" font-size="18" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423725">Sketch walk</text>
+<text id="s6-t26" x="37.0" y="637.4" font-family="arial" font-size="12" font-weight="normal" fill="#595959" data-miro-id="3458764687300423726">Est. 40 min · EUR 0 total · Outdoors · Light</text>
+<text id="s6-t27" data-miro-id="3458764687300423727" x="36.2199999999998" y="665" fill="#595959" font-family="arial" font-size="14" data-width="283" data-height="20" text-anchor="start">Walk and sketch one detail together.</text>
+<text id="s6-t28" data-miro-id="3458764687300423728" x="36.98" y="692.6" fill="#1a1a1a" font-family="arial" font-size="12" data-width="246" data-height="17" text-anchor="start">Fits Alex: creativity. Sam: outdoors.</text>
+<text id="s6-t29" x="37.0" y="720.9" font-family="arial" font-size="14" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423729">View steps</text>
+<text id="s6-t30" data-miro-id="3458764687300423730" x="38.4200000000001" y="788.5" fill="#595959" font-family="arial" font-size="12" data-width="314" data-height="34" text-anchor="start">Alex chooses, then Sam. Pick any plans you like.</text>
+<text id="s6-t31" x="116.3" y="842.7" font-family="arial" font-size="16" font-weight="bold" fill="#1a1a1a" data-miro-id="3458764687300423731">Start private choices</text>
+</g>
+</svg>
