@@ -30,6 +30,5 @@ object Catalogue {
             "Find a comfortable stopping place and sketch a detail for ten minutes.",
             "Show each other your sketches and walk back.", extraCategories = setOf(Category.WALKING)))
 
-    // Begin with the representative activity; extend after the end-to-end flow builds.
-    val all: List<ActivityTemplate> = listOf(photographyWalk)
+    val all: List<ActivityTemplate> = demonstration
 }
