@@ -1,11 +1,11 @@
 # Plan Together: development plan
 
 Prepared: 14 October 2026.
-Updated: 19 October 2026.
-Status: curated Android milestone implemented and verified on the emulator with Room and 15 templates; build, seven essential unit tests and lint pass. Backend/live AI remains the next milestone.
+Updated: 21 October 2026.
+Status: curated Android milestone retained; bounded FastAPI/fake-provider personalisation now works through Docker and Android, with validated framing/interest choices, curated fallback and saved snapshots. Six backend tests, seven Android tests, APK build and lint pass; developer integration walkthrough completed on 21 October. Groq adapter is implemented, but live credentials/model access/account limits and real output review remain unverified.
 Target: approximately two weeks, provisionally 28 October 2026. This is a planning target, not a confirmed university deadline. Weekly availability is not yet specified.
 
-The initial design is documented in [WIREFRAME_BRIEF.md](WIREFRAME_BRIEF.md). The new-chat implementation handoff is [BUILD_CHAT_PROMPT.md](BUILD_CHAT_PROMPT.md). Keep this development plan authoritative as implementation decisions evolve; the handoff records the starting context.
+The initial design is documented in [WIREFRAME_BRIEF.md](WIREFRAME_BRIEF.md). [CONTINUE_CHAT_PROMPT.md](CONTINUE_CHAT_PROMPT.md) preserves the 21 October handoff used to begin the now-implemented backend/demo increment. [BUILD_CHAT_PROMPT.md](BUILD_CHAT_PROMPT.md) preserves the pre-implementation handoff. Use the status above, current code and development log for subsequent work; keep this plan authoritative as implementation decisions evolve.
 
 ## Purpose and users
 
@@ -76,7 +76,7 @@ flowchart LR
     Backend -->|Validated response or curated fallback| App
 ```
 
-This is the planned C4-style container overview. Refine the diagram with labelled relationships and actual responsibilities as implementation develops. A later component view can show screen/ViewModel, repository, matching logic, and provider adapter boundaries.
+The local backend now implements this boundary with a deterministic fake provider and optional Groq adapter. Android sends only participant interest tags and facts for its selected eligible templates. The provider chooses approved wording keys and supported interest focuses; free-form activity prose/steps are excluded. See [the implemented API contract](docs/PERSONALISATION_API.md) and the current labelled diagram in README. A later component view can show screen/ViewModel, repository, matching logic, and provider adapter boundaries.
 
 Planned screens: session list; session setup; participant preferences; handover; suggested plans; private selection; mutual reveal; saved-plan detail. Reuse UI components within this fresh application as appropriate.
 
@@ -115,7 +115,7 @@ Exit condition: two people can complete and reopen a saved plan using curated co
 
 ### 4. Add the backend and AI personalisation
 
-Create the small FastAPI service, validated request/response models, deterministic fake provider, provider adapter, Dockerfile and Docker Compose configuration. Add the essential AI validation/fallback unit tests. Integrate the app, then connect the configurable live provider when credentials and actual account limits have been verified.
+Implemented 21 October: small FastAPI service, validated request/response models, deterministic fake provider, configurable Groq adapter, Dockerfile and Docker Compose configuration; six focused backend cases; asynchronous Android integration, truthful labels and persistent snapshots. Docker execution and the app's demo/invalid/unavailable/unreachable paths were exercised. Actual live provider verification remains pending local credentials and account limits; see the precise record in `docs/VERIFICATION.md`.
 
 Reject unknown template IDs and conflicting constraint facts. Preserve the session through provider timeouts, rate limits or malformed output; display curated suggestions with an accurate source label. Test failure behaviour with the fake provider rather than depending on live requests.
 

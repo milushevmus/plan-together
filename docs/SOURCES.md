@@ -14,4 +14,14 @@ Consulted 19 October 2026. Original catalogue content and product wording were w
 - [Android data layer](https://developer.android.com/topic/architecture/data-layer): repository boundary, observable persisted state, coroutine mutations.
 - [Navigation documentation](https://developer.android.com/guide/navigation): Compose navigation host and destinations. Private participant stages deliberately do not become separate back-stack destinations.
 
-Version choices are pinned in `android/build.gradle.kts`, `android/app/build.gradle.kts` and the Gradle wrapper. Record future backend/provider sources when those features are implemented.
+Version choices are pinned in `android/build.gradle.kts`, `android/app/build.gradle.kts` and the Gradle wrapper.
+
+## Backend and local networking — consulted 21 October 2026
+
+- [FastAPI Docker deployment](https://fastapi.tiangolo.com/deployment/docker/): build a small service image from the official Python base.
+- Maintainer-published [FastAPI](https://pypi.org/project/fastapi/), [Pydantic](https://pypi.org/project/pydantic/), [Uvicorn](https://pypi.org/project/uvicorn/) and [HTTPX](https://pypi.org/project/httpx/) package metadata: Python compatibility and stable direct dependency versions. Selected FastAPI 0.156.8, Pydantic 2.14.1, Uvicorn 0.54.0, HTTPX 0.28.1 with Python 3.12.14. Full resolved graph is pinned in `backend/requirements.txt`.
+- [Pydantic models](https://docs.pydantic.dev/latest/concepts/models/): strict types, forbidden extra fields and explicit consistency checks. JSON structure alone cannot validate arbitrary generated activity prose, so the contract uses approved framing/tag selections instead.
+- [Android network security configuration](https://developer.android.com/privacy-and-security/security-config): debug-resource-only HTTP exceptions, explicit domains/subdomain policy and release cleartext denial.
+- [Android emulator networking](https://developer.android.com/studio/run/emulator-networking): emulator-to-host networking. The configured `10.0.2.2:8000` route is verified independently in the walkthrough; physical-device loopback needs ADB reverse forwarding.
+- [Android 17 local-network permission](https://developer.android.com/privacy-and-security/local-network-permission): target API 37 needs runtime `ACCESS_LOCAL_NETWORK` for LAN sockets. This explained the first app fallback despite successful host-alias reachability from ADB. The declaration/request is confined to debug local development.
+- [Groq compatibility](https://console.groq.com/docs/openai), [structured outputs / JSON object mode](https://console.groq.com/docs/structured-outputs), [active model lookup](https://console.groq.com/docs/models) and [rate limits](https://console.groq.com/docs/rate-limits): official sources for the configurable REST adapter. Public model/limit tables do not establish this account's access or real quota; live verification requires local credentials.

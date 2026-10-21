@@ -6,11 +6,11 @@ Set shared limits → enter two profiles → explore eligible plans → take tur
 
 ## Status and scope
 
-The curated Android flow is implemented with 15 original activity templates. Debug APK build, seven essential unit tests and Android lint have passed. The emulator walkthrough and its actual findings are recorded in [the development log](DEVELOPMENT_LOG.md) and [verification notes](docs/VERIFICATION.md).
+The Android flow is implemented with 15 original activity templates, local Room persistence and bounded backend personalisation. Debug APK build, seven essential Android unit tests, six focused backend tests and Android lint have passed. Docker and the app's demo/fallback integration have been exercised. Actual findings and remaining limits are recorded in [the development log](DEVELOPMENT_LOG.md) and [verification notes](docs/VERIFICATION.md).
 
 Currency is explicitly **EUR** for this milestone. Costs are estimates for **both people together**, stored as integer cents. Activities assume the materials stated in their descriptions; prices and durations are estimates, with no live venue, weather or booking data. [Data and matching rules](docs/DATA_MODEL.md) explain filtering, deterministic ranking, snapshots and resets.
 
-Backend and live AI personalisation are the next milestone. There are no accounts, remote invitations, synchronisation or maps. Private turns protect the shared-device UI; they do not secure data against someone inspecting the device/database.
+The local FastAPI backend and Android HTTP integration now support deterministic demo personalisation and curated fallback. The provider can only select approved framing and verified interest focuses; original activity facts and steps stay curated. See [the contract](docs/PERSONALISATION_API.md) and [backend runbook](backend/README.md). Live Groq verification is tracked separately in the verification record. There are no accounts, remote invitations, synchronisation or maps. Private turns protect the shared-device UI; they do not secure data against someone inspecting the device/database.
 
 ## Build, test and run
 
@@ -28,6 +28,8 @@ Backend and live AI personalisation are the next milestone. There are no account
    ```sh
    JAVA_HOME='/Applications/Android Studio.app/Contents/jbr/Contents/Home' ./gradlew :app:assembleDebug
    ```
+
+   Recheck that path's version after Studio updates: on 21 October it contains JDK 25.0.3, which passed the recorded build; the historical 19 October setup used JDK 21.0.10. Pinned project dependencies were not upgraded. An iCloud generated-cache read stalled the final in-place build; the identical Android sources built successfully under `/private/tmp`, as documented in the verification notes. The verified APK/reports were copied to their paths below.
 
 4. Start an emulator or connect an Android device. Select it in Android Studio and run `app`, or use:
 
@@ -51,18 +53,26 @@ flowchart LR
     VM --> Match[Deterministic constraint matching]
     Catalogue[15 curated templates] --> Match
     Match --> VM
-    VM -. Later: eligible template facts .-> API[FastAPI in Docker Compose]
-    API -. Validated personalisation or fallback .-> VM
-    API -. Server-side credentials .-> Provider[Configurable model provider]
+    VM -->|Interests and eligible facts only; asynchronous| API[Stateless FastAPI in Docker Compose]
+    API -->|Checked choices or curated fallback| VM
+    API --> Provider[Deterministic fake / configurable Groq]
+    Provider -->|Untrusted output validated by service| API
 ```
 
 - `android/app/src/main/java/com/plantogether/domain/`: models, catalogue, matching and intersection; independent of Android UI/storage.
 - `android/app/src/main/java/com/plantogether/data/`: Room DAO/database and aggregate repository. The exported Room schema is committed in `android/app/schemas/`.
 - `android/app/src/main/java/com/plantogether/ui/`: reusable screen families and ViewModel actions. Only Sessions and session routes enter the navigation stack; private participant stages are stored session state.
 - `docs/`: data rules, sources, verification and the small Backlog/Doing/Review/Done board.
+- `backend/`: validated FastAPI models, provider boundary, focused standard-library unit tests, reproducible pinned dependencies and Docker image. `compose.yaml` binds the service to host loopback.
 - `design/`: preserved initial wireframes and existing Miro board references. Open `design/wireframes/index.html` locally; these HTML drafts are static design references.
 
-Tests deliberately cover only matching/budget boundaries, ranking/distinctness/shortages, truthful relevance and exact mutual intersection. There are no automated Room or Compose UI tests. The main flow, privacy, alternate states and restart persistence use a brief emulator walkthrough.
+Android's seven tests cover matching/budget boundaries, ranking/distinctness/shortages, truthful relevance and exact mutual intersection. Six focused backend cases cover valid output, conflicting/unapproved content, malformed output, provider failure/timeout/rate limit/cancellation, the wired HTTP validation boundary and Groq adapter error mapping using synthetic HTTP. There are no automated Room or Compose UI tests. The main flow, privacy, alternate states and restart persistence use a brief emulator walkthrough.
+
+## Run with personalisation
+
+From the repository root, run `docker compose up --build -d --wait`. Debug Android builds call `http://10.0.2.2:8000` (the emulator's host alias) on newly prepared rounds. No API key is needed. Provider output is visibly labelled **Demo personalisation · fake provider**, never live AI. Stopping the service leaves curated planning usable. While checking personalisation, **Continue with curated plans** freezes that round immediately.
+
+Only debug resources permit HTTP to the emulator host alias and loopback. Release builds default to curated-only operation; a configured release backend must use HTTPS. Device forwarding, provider failure modes, Python setup and environment configuration are documented in [backend/README.md](backend/README.md).
 
 ## Project record
 
