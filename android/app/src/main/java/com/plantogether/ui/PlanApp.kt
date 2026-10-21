@@ -121,7 +121,7 @@ private fun SessionsScreen(state: AppState, newSession: () -> Unit, open: (Strin
         Heading("Find your next\nshared yes.", "Two people. One phone. A small plan you both want to do.")
         if (state.sessions.isEmpty()) {
             Notice("Start with your shared limits, take turns choosing privately, then reveal your mutual favourites.")
-            Text("Your sessions and saved plans will appear here. Everything stays on this device.")
+            Text("Your sessions and saved plans stay on this device. Personalisation sends only interests and eligible activity facts to the configured service.")
             if (state.error != null) Secondary("Try loading again", action = retry)
         } else {
             Text("Your sessions", style = MaterialTheme.typography.titleLarge)
@@ -174,7 +174,7 @@ private fun SessionScreen(s: Session, state: AppState, vm: PlanViewModel, home: 
             "Choose your interests and limits. You'll explore the plans together afterwards.", busy, back) {
             vm.stage(s.id, Stage.PROFILE_SECOND)
         }
-        Stage.EXPLORE -> ExploreScreen(s, busy, back, edit) { vm.startChoices(s.id) }
+        Stage.EXPLORE -> ExploreScreen(s, busy, s.id in state.personalising, back, edit) { vm.startChoices(s.id) }
         Stage.HANDOVER_FIRST, Stage.HANDOVER_SECOND -> {
             val person = if (effectiveStage == Stage.HANDOVER_FIRST) 0 else 1
             Handover(s.profile(person).name, "Make your private choices",
@@ -309,6 +309,7 @@ private fun PlanCard(candidate: Candidate, selected: Boolean? = null, enabled: B
             Text("Est. ${a.minutes} min · ${euros(a.costCents)} total\n${a.setting.label} · ${a.intensity.label}",
                 style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
             Text(a.description)
+            candidate.personalisation?.let { Notice(it) }
             Text(candidate.relevance, style = MaterialTheme.typography.bodySmall)
             TextButton(onClick = { expanded = !expanded }) { Text(if (expanded) "Hide steps" else "View steps") }
             if (expanded) a.steps.forEachIndexed { index, step -> Text("${index + 1}. $step", style = MaterialTheme.typography.bodyMedium) }
@@ -318,22 +319,26 @@ private fun PlanCard(candidate: Candidate, selected: Boolean? = null, enabled: B
 }
 
 @Composable
-private fun ExploreScreen(s: Session, busy: Boolean, back: () -> Unit, edit: () -> Unit, choose: () -> Unit) {
+private fun ExploreScreen(s: Session, busy: Boolean, personalising: Boolean, back: () -> Unit, edit: () -> Unit, choose: () -> Unit) {
     Page("Explore together", back, footer = {
-        if (s.candidates.isNotEmpty()) Primary("Start private choices", !busy, choose)
+        if (s.candidates.isNotEmpty()) Primary(if (personalising) "Continue with curated plans" else "Start private choices", !busy, choose)
         Secondary("Edit settings or preferences", !busy, edit)
     }) {
         Heading(if (s.candidates.isEmpty()) "No activities fit\nthese settings." else "A few possibilities,\nfor both of you.",
             "${s.first.name} + ${s.second.name} · ${s.draft.minutes} ${if (s.draft.minutes.trim().toIntOrNull() == 1) "minute" else "minutes"} available")
         val settings = s.draft.validated()
         Text("Budget ${settings?.let { euros(it.budgetCents) } ?: "EUR —"} total · ${s.draft.setting.label}")
+        if (personalising) {
+            LinearProgressIndicator(Modifier.fillMaxWidth())
+            Notice("Checking personalisation… You can continue now with your curated plans.")
+        } else s.personalisationNotice?.let { Notice(it) }
         when (s.eligibleCount) {
             0 -> Notice("Try more time, a different setting or updated preferences. We keep your inputs; your exclusions are never relaxed automatically.")
             1, 2 -> Notice("Only ${s.eligibleCount} ${if (s.eligibleCount == 1) "activity fits" else "activities fit"} all your limits. You can continue with these or adjust your inputs.")
             else -> Text("Three distinct plans from ${s.eligibleCount} eligible activities. Explore the steps together, then choose privately.")
         }
         s.candidates.forEach { key(it.template.id) { PlanCard(it) } }
-        Text("Curated plans. Time and cost are estimates; no live venue or price data.", style = MaterialTheme.typography.bodySmall)
+        Text("Activity facts and steps stay curated. Time and cost are estimates; no live venue or price data.", style = MaterialTheme.typography.bodySmall)
     }
 }
 
@@ -398,6 +403,7 @@ private fun SavedScreen(saved: SavedPlan, busy: Boolean, home: () -> Unit, toggl
         Heading(a.title, saved.participants.joinToString(" + "))
         Text("Est. ${a.minutes} min · ${euros(a.costCents)} total\n${a.setting.label} · ${a.intensity.label}")
         Text(a.description)
+        saved.candidate.personalisation?.let { Notice(it) }
         Text("Your checklist", style = MaterialTheme.typography.titleLarge)
         a.steps.forEachIndexed { index, step ->
             val checked = saved.stepId(index) in saved.checkedStepIds

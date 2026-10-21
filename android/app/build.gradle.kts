@@ -15,7 +15,14 @@ android {
         versionCode = 1
         versionName = "0.1.0"
     }
-    buildFeatures { compose = true }
+    val debugBackend = providers.gradleProperty("planTogetherBackendUrl").getOrElse("http://10.0.2.2:8000")
+    val releaseBackend = providers.gradleProperty("planTogetherReleaseBackendUrl").getOrElse("")
+    require(releaseBackend.isEmpty() || releaseBackend.startsWith("https://")) { "Release backend must use HTTPS" }
+    buildTypes {
+        getByName("debug") { buildConfigField("String", "BACKEND_URL", "\"${debugBackend.replace("\\", "\\\\").replace("\"", "\\\"")}\"") }
+        getByName("release") { buildConfigField("String", "BACKEND_URL", "\"${releaseBackend.replace("\\", "\\\\").replace("\"", "\\\"")}\"") }
+    }
+    buildFeatures { compose = true; buildConfig = true }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
