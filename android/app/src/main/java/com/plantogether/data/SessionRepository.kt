@@ -24,6 +24,7 @@ class SessionRepository(private val dao: SessionDao) {
         val current = decode(requireNotNull(dao.get(id)) { "Session not found" })
         store(change(current))
     }
+    suspend fun deleteAll() = mutex.withLock { dao.deleteAll() }
     private suspend fun store(session: Session) {
         dao.put(SessionEntity(session.id, session.createdAt, json.encodeToString(session)))
     }

@@ -13,6 +13,8 @@ interface SessionDao {
     @Query("SELECT * FROM sessions WHERE id = :id")
     suspend fun get(id: String): SessionEntity?
     @Upsert suspend fun put(entity: SessionEntity)
+    @Query("DELETE FROM sessions")
+    suspend fun deleteAll()
 }
 
 @Database(entities = [SessionEntity::class], version = 1, exportSchema = true)

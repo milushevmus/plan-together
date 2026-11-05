@@ -1,6 +1,6 @@
 # Lightweight task board
 
-Updated 21 October 2026. Keep one main implementation task in Doing.
+Updated 4 November 2026. Keep one main implementation task in Doing.
 
 ## Backlog
 
@@ -9,11 +9,11 @@ Updated 21 October 2026. Keep one main implementation task in Doing.
 
 ## Doing
 
-- No active implementation task; backend/demo increment is complete. Live verification awaits local provider configuration.
+- No active implementation task; Android feedback/copy increments and backend/demo are complete. Live verification awaits local provider configuration.
 
 ## Review
 
-- Student review of the working curated Android demo; no usability feedback has been recorded yet.
+- Student screen review recorded on 4 November: simplify Sessions, move provenance into expanded steps, use standard navigation icons and provide local-data deletion. Changes implemented; the subsequent request for a warmer, relationship-focused voice is also implemented. Follow-up student review remains.
 
 ## Done
 
@@ -28,3 +28,7 @@ Updated 21 October 2026. Keep one main implementation task in Doing.
 - FastAPI backend, deterministic fake/fault modes, optional Groq REST adapter, six focused offline backend tests, pinned Python dependencies, Dockerfile and healthy local Compose execution.
 - Asynchronous Android integration with bounded deadlines/cancellation, guarded round tokens, immediate curated continuation, debug-only HTTP/local-network permission and truthful persisted source labels.
 - 21 October developer checks: demo content, invalid/unavailable provider, unreachable backend, delayed-response round freezing, second-person Back/restart privacy and saved demo/checklist reopening. Seven Android tests, APK build and lint pass. No live AI/user study claimed.
+
+- 4 November feedback increment: plain Sessions title/subtitle, Settings gear with data explanation and confirmed local deletion, mirrored Back icons across screens, provenance below expanded steps. Eight Android tests pass (including one focused deletion regression), APK/lint pass; separate-package emulator checks covered source expansion, cancellation, deletion/restart and a new session after deletion.
+
+- 4 November copy review: “Make time for each other” home, supportive wording through preferences/handovers/choosing/reveal/completion and plain-language personalisation notices. Full fictional two-person walkthrough completed, including empty choice, no overlap, zero matches, reset, save and completion. Repeated numbered build-output copies isolated by moving CloudDocs build outputs into a checkout-specific local cache.

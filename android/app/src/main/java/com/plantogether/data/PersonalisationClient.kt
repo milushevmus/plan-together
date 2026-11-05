@@ -31,7 +31,7 @@ class PersonalisationClient(private val baseUrl: String) {
     private val json = Json { encodeDefaults = true }
 
     suspend fun personalise(session: Session): PersonalisationResult {
-        if (baseUrl.isBlank()) return PersonalisationResult(session.candidates, "Using curated plans on this device.")
+        if (baseUrl.isBlank()) return PersonalisationResult(session.candidates, "Your ready-made plans are here. Choose what you'd enjoy together.")
         return try {
             withTimeout(8_000) {
                 val body = PersonalisationRequest(participants = listOf(session.first, session.second).map { ParticipantInput(it.interests) },
@@ -44,10 +44,10 @@ class PersonalisationClient(private val baseUrl: String) {
                 if (response.source == "CURATED_FALLBACK") {
                     require(response.choices.isEmpty() && response.model == null)
                     val message = when (response.reason) {
-                        "timeout" -> "Personalisation took too long. Your curated plans are ready."
-                        "rate_limit" -> "Personalisation is busy. Your curated plans are ready."
-                        "provider_unavailable" -> "Personalisation is unavailable. Your curated plans are ready."
-                        "invalid_output" -> "Personalisation could not be checked. Your curated plans are ready."
+                        "timeout" -> "We couldn't personalise in time. You can still explore your ready-made plans."
+                        "rate_limit" -> "Personalisation is busy right now. You can still choose a ready-made plan."
+                        "provider_unavailable" -> "Personalisation is unavailable right now. You can still explore your ready-made plans."
+                        "invalid_output" -> "We couldn't verify the personalisation. You can still explore your ready-made plans."
                         else -> error("Unknown fallback reason")
                     }
                     fallback(session, message)
@@ -73,15 +73,15 @@ class PersonalisationClient(private val baseUrl: String) {
                         candidate.copy(source = source, personalisation = "${choice.framing.text}\n$focusText")
                     }
                     PersonalisationResult(candidates, if (response.source == "DEMO")
-                        "Demo personalisation uses a deterministic fake provider. Activity facts and steps stay curated."
-                        else "Live AI selected checked wording and interest focuses. Activity facts and steps stay curated.")
+                        "Demo personalisation · simulated provider. Activity details and steps stay the same."
+                        else "AI has added a personal touch. Activity details and steps stay the same.")
                 }
             }
         } catch (_: TimeoutCancellationException) {
-            fallback(session, "Personalisation took too long. Your curated plans are ready.")
+            fallback(session, "We couldn't personalise in time. You can still explore your ready-made plans.")
         } catch (e: CancellationException) { throw e }
         catch (_: Exception) {
-            fallback(session, "Could not reach or check personalisation. Your curated plans are ready.")
+            fallback(session, "We couldn't personalise this time. You can still explore your ready-made plans.")
         }
     }
 

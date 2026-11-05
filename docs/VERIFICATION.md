@@ -237,3 +237,73 @@ The backend/demo/container/Android increment is complete independently of that
 credential requirement. No physical device or user study was performed. Bounding
 personalisation to approved presentation choices trades creative breadth for
 enforceable consistency; its usefulness has not yet been evaluated with users.
+
+
+## Student feedback and local-data controls — 4 November 2026
+
+The student reviewed the actual app screens and requested a simpler Sessions introduction, less prominent card provenance, standard navigation icons and a way to delete local data. This is recorded student feedback; no organised user study is claimed.
+
+Built an identical Android source copy at `/private/tmp/plan-together-ui-review-20261104` with Android Studio's bundled JDK, preserving the existing dependency pins:
+
+```sh
+JAVA_HOME='/Applications/Android Studio.app/Contents/jbr/Contents/Home' ./gradlew :app:assembleDebug :app:testDebugUnitTest :app:lintDebug --console=plain --no-daemon --offline
+```
+
+**Passed (1m 23s):** debug APK, all eight tests (0 failures/errors/skips), lint (0 errors, two warnings: an existing dependency update suggestion and SharedPreferences KTX style advice). The seven domain tests remain; one focused repository regression for the newly added destructive feature checks deletion waiting for an in-progress write, clearing a full saved-session aggregate, rejecting obsolete updates and allowing a new session. No automated Room/Compose/ViewModel suite was introduced.
+
+For the manual check, a temporary Gradle init script changed only the verification build's application ID to `com.plantogether.review`. It was installed alongside `com.plantogether`; destructive checks used **only this isolated package**, with fictional Alex/Sam fixtures created from the committed Room schema: one active round and one saved Photography walk with a checked step. No deletion action was invoked in the student's application.
+
+Actual emulator results:
+
+- Empty Sessions showed only the plain title/subtitle in its content, a Settings gear and New session. [Screenshot](evidence/simplified-home.png) captured and visually inspected.
+- Shared toolbar used a Back arrow with the accessibility label `Back`, with no visible Back text.
+- Collapsed candidate cards had no Source label; expanding steps showed `Source: Curated fallback` at their bottom; collapsing hid it again. Facts, relevance and steps were preserved. Expanded screenshot was visually inspected.
+- Settings deletion confirmation stated that all sessions, both profiles/choices, saved plans and checklists are permanently removed, with Cancel and Delete all. [Dialog screenshot](evidence/delete-local-data-confirmation.png) captured and visually inspected.
+- Cancel preserved both fictional sessions and the saved plan.
+- Confirmed deletion showed success, removed both sessions and remained empty after force-stop/reopening.
+- New session still opened setup after deletion and its draft appeared in Sessions on returning with the arrow.
+
+The emulator was intermittently slow: the first review launch took about 48 seconds and one UIAutomator call timed out. The crash buffer contained repeated Android UWB service failures, not an observed Plan Together exception. Subsequent inspection and the complete check succeeded without wiping emulator data.
+
+The normal APK and generated test/lint reports were copied to their README paths. The normal application was updated using `adb install -r`, which preserves its data. Temporary helper scripts, fixtures and the alternate-package build remain outside the repository; no backend/provider configuration was changed. These checks do not establish live Groq behaviour.
+
+
+## Original-checkout duplicate-class recovery — 4 November 2026
+
+After the student reported an Android Studio D8 `defined multiple times` failure, inspection found **73 numbered generated `.class` copies** under `android/app/build/intermediates/built_in_kotlinc/debug/compileDebugKotlin/classes`. No matching numbered Kotlin source files existed. D8 was reading both a normal class and a stale ` 2.class` file. The origin of the extra files was not conclusively established.
+
+Ran directly in the original CloudDocs `android/` checkout:
+
+```sh
+JAVA_HOME='/Applications/Android Studio.app/Contents/jbr/Contents/Home' ./gradlew :app:clean :app:assembleDebug :app:testDebugUnitTest --console=plain --no-daemon --offline
+```
+
+**Passed in 23 seconds:** regenerated APK, eight passing tests, zero failures/errors/skips. Post-clean inspection found zero numbered class copies. This repairs the original workspace, beyond the earlier temporary-copy build. Only generated module output was cleaned; no application sources, dependencies, installed app data or the student's newly generated JDK-25 daemon configuration were removed.
+
+A follow-up `:app:assembleDebug --console=plain --no-daemon --offline` without cleaning also **passed in 7 seconds**, with all 39 actionable tasks up to date. This verifies the normal incremental build path after recovery.
+
+
+## Relationship-focused copy and recurring output duplication — 4 November 2026
+
+The next student review requested a warmer home invitation and consistent supportive wording through the app. Home is now “Make time for each other”, with a short relationship-focused subtitle. Clear cost/time limits, deletion consequences, private-turn rules and demo/live/fallback provenance remain. Catalogue/saved snapshots were retained; newly prepared rounds receive the new runtime messages.
+
+The first build exposed six renewed numbered generated resource files, including `packaged_res/.../drawable/ic_arrow_back 2.xml`; `parseDebugLocalResources` failed file-name validation. The earlier clean had therefore only repaired the immediate state. No numbered source copies existed. `android/build.gradle.kts` now sets `layout.buildDirectory` outside CloudDocs for CloudDocs checkouts only. A SHA-256 prefix of the canonical checkout path isolates different checkouts. On this Mac the active module directory is `/Users/mm/Library/Caches/PlanTogether/5eefda375df01af5/app/`; ordinary checkout paths remain unchanged.
+
+From the original `android/` directory, `:app:assembleDebug :app:testDebugUnitTest :app:lintDebug --console=plain --no-daemon --offline` passed in **43 s**: eight tests with zero failures/errors/skips, lint zero errors and two warnings. A follow-up `:app:assembleDebug` without cleaning passed in **8 s**, all 39 tasks up to date, despite the old CloudDocs output retaining numbered resource files. This checks that those stale files no longer participate in the build.
+
+The full copy walkthrough used the separate `com.plantogether.review` package with newly entered fictional Alex/Sam profiles, rather than altering the student's existing sessions:
+
+- Viewed the new title/subtitle and CTA, setup text and both preference forms.
+- Completed both named handovers and private turns.
+- Finished the first turn without choices, checked the supportive confirmation, and saw the no-shared-favourites state after the second person's selection.
+- Opened the edit/reset dialog, changed time to one minute and observed the no-plan state without a misleading plans-ready notice. Restored 60 minutes; profiles were retained.
+- Chose Photography walk for both people, saw one shared favourite, explicitly selected it and saved it.
+- Viewed the saved steps, marked completed and saw the completion message; opened Settings.
+
+Screenshots were captured through the flow. Home, preferences, empty-choice dialog, no-overlap, no-match and completed screens were visually inspected for wrapping and control readability. Selected evidence: [relationship-focused home](evidence/relationship-home.png), [supportive no-overlap state](evidence/supportive-no-match.png). No organised user study or live Groq evaluation is implied.
+
+After the last wording polish, the final original-checkout APK/tests/lint check passed again in **33 seconds**. No additional tests were added for wording changes.
+
+Android Studio was switched to the verified PlanTogether project window (the toolbar showed the correct CloudDocs checkout), and Sync Project with Gradle Files completed successfully (`prepareKotlinBuildScriptModel`, BUILD SUCCESSFUL in 3 s). No dependency upgrade prompt was accepted.
+
+The main package was updated with `adb install -r`; its installed APK SHA-256 matched the verified APK in the active local build directory. This update preserved the existing application data.

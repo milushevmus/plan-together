@@ -9,6 +9,7 @@ import java.util.UUID
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.joinAll
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
@@ -37,18 +38,21 @@ class PlanViewModel(private val repository: SessionRepository, private val perso
                 }
             } catch (e: CancellationException) { throw e }
             catch (_: Exception) {
-                _state.update { it.copy(loading = false, error = "Could not read saved sessions. Your stored data has been kept. Try again.") }
+                _state.update { it.copy(loading = false, error = "Your saved plans couldn't be opened. They're still on this phone. Please try again.") }
             }
         }
     }
     fun clearError() { _state.update { it.copy(error = null) } }
-    private fun work(block: suspend () -> Unit) {
+    private fun work(
+        errorMessage: String = "That change couldn't be saved. Your last saved version is still here. Please try again.",
+        block: suspend () -> Unit
+    ) {
         _state.update { it.copy(pendingWrites = it.pendingWrites + 1) }
         viewModelScope.launch {
             try { block() }
             catch (e: CancellationException) { throw e }
             catch (_: Exception) {
-                _state.update { it.copy(error = "Could not save that change. The last saved version is kept. Please try the action again.") }
+                _state.update { it.copy(error = errorMessage) }
             } finally { _state.update { it.copy(pendingWrites = it.pendingWrites - 1) } }
         }
     }
@@ -85,7 +89,7 @@ class PlanViewModel(private val repository: SessionRepository, private val perso
                 }
             } catch (e: CancellationException) { throw e }
             catch (_: Exception) {
-                _state.update { it.copy(error = "Could not save personalisation. Your stored curated plans are kept.") }
+                _state.update { it.copy(error = "We couldn't save that personal touch. Your ready-made plans are still here.") }
             } finally {
                 if (personalisationJobs[snapshot.id] == coroutineContext[Job]) {
                     personalisationJobs.remove(snapshot.id)
@@ -97,6 +101,19 @@ class PlanViewModel(private val repository: SessionRepository, private val perso
         job.start()
     }
     fun create(open: (String) -> Unit) = work { open(repository.create()) }
+    fun deleteLocalData(onDeleted: () -> Unit) = work("Could not delete local data. Please try again.") {
+        lockChoices()
+        val jobs = personalisationJobs.values.toList()
+        personalisationJobs.clear()
+        _state.update { it.copy(personalising = emptySet()) }
+        jobs.forEach { it.cancel() }
+        // Finish cancelled jobs before deleting, including a result already being saved.
+        jobs.joinAll()
+        repository.deleteAll()
+        _state.update { it.copy(sessions = emptyList(), error = null) }
+        observe()
+        onDeleted()
+    }
     fun draft(id: String, draft: SetupDraft) = change(id) { it.copy(draft = draft) }
     fun profile(id: String, person: Int, profile: Profile) = change(id) {
         if (person == 0) it.copy(first = profile) else it.copy(second = profile)
@@ -108,7 +125,8 @@ class PlanViewModel(private val repository: SessionRepository, private val perso
         return session.copy(stage = Stage.EXPLORE, editing = false,
             candidates = result.candidates, eligibleCount = result.eligibleCount,
             firstSelections = emptySet(), secondSelections = emptySet(),
-            roundToken = UUID.randomUUID().toString(), personalisationNotice = "Your curated plans are ready.")
+            roundToken = UUID.randomUUID().toString(),
+            personalisationNotice = if (result.candidates.isEmpty()) null else "Your plans are ready to explore together.")
     }
     fun continueSetup(id: String) = change(id) {
         requireNotNull(it.draft.validated())
@@ -133,7 +151,7 @@ class PlanViewModel(private val repository: SessionRepository, private val perso
         change(id) {
             require(it.candidates.isNotEmpty())
             it.copy(stage = Stage.HANDOVER_FIRST, roundToken = null,
-                personalisationNotice = if (interrupted) "Using curated plans for this round." else it.personalisationNotice)
+                personalisationNotice = if (interrupted) "You've kept these ready-made plans for this round." else it.personalisationNotice)
         }
     }
     fun unlock(id: String, person: Int) {
