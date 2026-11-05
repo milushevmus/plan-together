@@ -1,6 +1,6 @@
 # Curated milestone data and matching contract
 
-19 October 2026. Implements R1–R4 and R6–R8; backend personalisation follows later.
+Updated 21 October 2026. Curated rules implement R1–R4 and R6–R8; bounded personalisation adds R5/R9 as documented in [the API contract](PERSONALISATION_API.md).
 
 ## Stored session aggregate
 
@@ -8,7 +8,7 @@
 
 One Room row stores the session ID, timestamp and a versioned JSON aggregate. Each change replaces that row atomically. A mutex serializes read/modify/write changes; a failed write leaves the last committed state visible with an error and a retry path. This deliberately small aggregate avoids multi-table transaction machinery for two people and three candidates. JSON format version and Room schema are explicit; future schema changes require migration, never destructive fallback.
 
-Stages: setup → preferences 1 → preferences handover → preferences 2 → explore → choices handover 1 → choices 1 → choices handover 2 → choices 2 → reveal → saved. The UI has only Sessions and a session route in Navigation Compose. Individual turns are persisted stages, not back-stack destinations. Back during a private turn returns to that person's neutral handover. Backgrounding, rotation and reopening also gate private choices behind that handover; neither can reopen the preceding person's screen. This is shared-device UI privacy, not database security.
+Stages: setup → preferences 1 → preferences handover → preferences 2 → explore → choices handover 1 → choices 1 → choices handover 2 → choices 2 → reveal → saved. The UI has Sessions, Settings and a session route in Navigation Compose. Individual turns are persisted stages, not back-stack destinations. Back during a private turn returns to that person's neutral handover. Backgrounding, rotation and reopening also gate private choices behind that handover; neither can reopen the preceding person's screen. This is shared-device UI privacy, not database security.
 
 ## Catalogue and currency
 
@@ -35,4 +35,32 @@ Both people choose from identical candidate IDs/facts. Multiple and zero choices
 
 Choosing again clears both choice sets, preserves candidates and starts the first person's handover. Editing after candidates exist requires a reset explanation/confirmation first, clears candidates and both choice sets, and preserves both profiles and setup draft. Users can edit settings or either profile independently and regenerate; they need not re-enter the other person's preferences. Saved sessions are immutable in their setup/content; checklist and completion remain editable. Start another session for a new saved plan.
 
-Mark completed checks all steps; unchecking a step reopens the plan. Checklist state and completion are saved after each action. No network permission, backend, API key or AI fallback claim is needed in this milestone.
+Mark completed checks all steps; unchecking a step reopens the plan. Checklist state and completion are saved after each action.
+
+## Personalisation snapshots and compatibility
+
+`Candidate.personalisation` is a nullable, locally rendered approved framing/focus
+string. `source` distinguishes curated, demo fake provider, live Groq/model and
+curated fallback. All displayed personalisation/source content is copied into
+the saved candidate. Template facts, description, steps and checklist IDs do not
+change. Names are used only locally when rendering verified interest focuses.
+
+`Session.roundToken` and `personalisationNotice` have null defaults, as does the
+new candidate field. Room schema version 1 and aggregate format version 1 remain
+valid: old JSON decodes through these defaults. No destructive migration or
+clearing is used. Existing candidate/saved snapshots never trigger regeneration.
+
+Preparing a new round persists curated snapshots and a UUID token, then starts
+the HTTP request outside the repository mutex on an IO dispatcher. The UI can
+continue with curated content while waiting. Applying a response atomically checks
+the token, Explore stage, unchanged inputs/candidates, empty selection sets and
+absence of a saved plan. Editing/entering private choices cancels pending work and
+invalidates the token; a late response is discarded. Process death leaves the
+persisted curated snapshots usable. Network work never holds a repository lock or
+counts as a pending storage write, so offline planning remains responsive.
+
+## User-requested local data deletion — 4 November 2026
+
+Settings is opened from the Sessions gear icon. **Delete all local data** requires an explicit confirmation naming sessions, preferences, choices, saved plans and checklist progress; cancelling has no storage effect. While deletion runs, navigation and repeated actions are disabled. The ViewModel locks private choices, cancels and joins every pending personalisation job, then deletes all aggregate rows under the repository mutex. Existing writes finish before deletion; an obsolete update cannot recreate a removed row. The observer is restarted to clear stale or unreadable in-memory results, and success is shown only after the database operation completes. The catalogue, schema and Android permissions are unchanged. This is logical application-data deletion, with no claim of forensic erasure.
+
+The Sessions introduction now has one plain title and subtitle. Data-sharing explanations live in Settings. Shared toolbar Back controls use a mirrored arrow icon with an accessibility label. Suggestion cards retain their provenance in the snapshot, displaying it only below the expanded steps; the saved detail retains it at the bottom.

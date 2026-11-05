@@ -50,7 +50,8 @@ fun euros(cents: Long): String = "EUR ${BigDecimal.valueOf(cents, 2).toPlainStri
     }
 }
 @Serializable data class Candidate(
-    val template: ActivityTemplate, val relevance: String, val source: String = "Curated plan"
+    val template: ActivityTemplate, val relevance: String, val source: String = "Curated plan",
+    val personalisation: String? = null
 )
 @Serializable enum class Stage {
     SETUP, PROFILE_FIRST, HANDOVER_PREFERENCES, PROFILE_SECOND, EXPLORE,
@@ -75,7 +76,8 @@ fun euros(cents: Long): String = "EUR ${BigDecimal.valueOf(cents, 2).toPlainStri
     val stage: Stage = Stage.SETUP, val editing: Boolean = false,
     val candidates: List<Candidate> = emptyList(), val eligibleCount: Int = 0,
     val firstSelections: Set<String> = emptySet(), val secondSelections: Set<String> = emptySet(),
-    val saved: SavedPlan? = null
+    val saved: SavedPlan? = null,
+    val roundToken: String? = null, val personalisationNotice: String? = null
 ) {
     fun profile(person: Int) = if (person == 0) first else second
     fun choices(person: Int) = if (person == 0) firstSelections else secondSelections

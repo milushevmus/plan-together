@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "participants": [
+    {"interests": ["PHOTOGRAPHY"]},
+    {"interests": ["OUTDOORS"]}
+  ],
+  "candidates": [
+    {"id": "photo-walk", "minutes": 45, "costCents": 0, "currency": "EUR",
+     "setting": "OUTDOORS", "intensity": "LIGHT",
+     "interests": ["PHOTOGRAPHY", "OUTDOORS"], "categories": ["WALKING"]}
+  ]
+}

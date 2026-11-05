@@ -1,0 +1,5 @@
+# Direct dependencies; requirements.txt pins the resolved runtime graph.
+fastapi==0.156.8
+pydantic==2.14.1
+uvicorn==0.54.0
+httpx==0.28.1

@@ -3,9 +3,13 @@ package com.plantogether.ui
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.plantogether.data.SessionRepository
+import com.plantogether.data.PersonalisationClient
 import com.plantogether.domain.*
+import java.util.UUID
 import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.joinAll
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
@@ -13,13 +17,15 @@ import kotlinx.coroutines.launch
 
 data class AppState(
     val sessions: List<Session> = emptyList(), val loading: Boolean = true,
-    val pendingWrites: Int = 0, val error: String? = null, val unlockedSession: String? = null
+    val pendingWrites: Int = 0, val error: String? = null, val unlockedSession: String? = null,
+    val personalising: Set<String> = emptySet()
 ) { val busy get() = pendingWrites > 0 }
 
-class PlanViewModel(private val repository: SessionRepository) : ViewModel() {
+class PlanViewModel(private val repository: SessionRepository, private val personalisation: PersonalisationClient) : ViewModel() {
     private val _state = MutableStateFlow(AppState())
     val state = _state.asStateFlow()
     private var observation: Job? = null
+    private val personalisationJobs = mutableMapOf<String, Job>()
     init { observe() }
 
     fun observe() {
@@ -32,23 +38,82 @@ class PlanViewModel(private val repository: SessionRepository) : ViewModel() {
                 }
             } catch (e: CancellationException) { throw e }
             catch (_: Exception) {
-                _state.update { it.copy(loading = false, error = "Could not read saved sessions. Your stored data has been kept. Try again.") }
+                _state.update { it.copy(loading = false, error = "Your saved plans couldn't be opened. They're still on this phone. Please try again.") }
             }
         }
     }
     fun clearError() { _state.update { it.copy(error = null) } }
-    private fun work(block: suspend () -> Unit) {
+    private fun work(
+        errorMessage: String = "That change couldn't be saved. Your last saved version is still here. Please try again.",
+        block: suspend () -> Unit
+    ) {
         _state.update { it.copy(pendingWrites = it.pendingWrites + 1) }
         viewModelScope.launch {
             try { block() }
             catch (e: CancellationException) { throw e }
             catch (_: Exception) {
-                _state.update { it.copy(error = "Could not save that change. The last saved version is kept. Please try the action again.") }
+                _state.update { it.copy(error = errorMessage) }
             } finally { _state.update { it.copy(pendingWrites = it.pendingWrites - 1) } }
         }
     }
-    private fun change(id: String, block: (Session) -> Session) = work { repository.update(id, block) }
+    private fun change(id: String, block: (Session) -> Session) = work {
+        var newRound: Session? = null
+        repository.update(id) { old ->
+            block(old).also { next ->
+                if (next.roundToken != null && next.roundToken != old.roundToken &&
+                    next.stage == Stage.EXPLORE && next.candidates.isNotEmpty()) newRound = next
+            }
+        }
+        newRound?.let(::personalise)
+    }
+    private fun cancelPersonalisation(id: String): Boolean {
+        val job = personalisationJobs.remove(id)
+        job?.cancel()
+        _state.update { it.copy(personalising = it.personalising - id) }
+        return job != null
+    }
+    private fun personalise(snapshot: Session) {
+        cancelPersonalisation(snapshot.id)
+        _state.update { it.copy(personalising = it.personalising + snapshot.id) }
+        val job = viewModelScope.launch(start = CoroutineStart.LAZY) {
+            try {
+                // The HTTP operation is outside the repository's mutex/transform.
+                val result = personalisation.personalise(snapshot)
+                repository.update(snapshot.id) { current ->
+                    if (current.roundToken == snapshot.roundToken && current.stage == Stage.EXPLORE &&
+                        current.saved == null && current.firstSelections.isEmpty() && current.secondSelections.isEmpty() &&
+                        current.draft == snapshot.draft && current.first == snapshot.first && current.second == snapshot.second &&
+                        current.candidates == snapshot.candidates) {
+                        current.copy(candidates = result.candidates, personalisationNotice = result.notice, roundToken = null)
+                    } else current // A late response cannot replace a newer/frozen round.
+                }
+            } catch (e: CancellationException) { throw e }
+            catch (_: Exception) {
+                _state.update { it.copy(error = "We couldn't save that personal touch. Your ready-made plans are still here.") }
+            } finally {
+                if (personalisationJobs[snapshot.id] == coroutineContext[Job]) {
+                    personalisationJobs.remove(snapshot.id)
+                    _state.update { it.copy(personalising = it.personalising - snapshot.id) }
+                }
+            }
+        }
+        personalisationJobs[snapshot.id] = job
+        job.start()
+    }
     fun create(open: (String) -> Unit) = work { open(repository.create()) }
+    fun deleteLocalData(onDeleted: () -> Unit) = work("Could not delete local data. Please try again.") {
+        lockChoices()
+        val jobs = personalisationJobs.values.toList()
+        personalisationJobs.clear()
+        _state.update { it.copy(personalising = emptySet()) }
+        jobs.forEach { it.cancel() }
+        // Finish cancelled jobs before deleting, including a result already being saved.
+        jobs.joinAll()
+        repository.deleteAll()
+        _state.update { it.copy(sessions = emptyList(), error = null) }
+        observe()
+        onDeleted()
+    }
     fun draft(id: String, draft: SetupDraft) = change(id) { it.copy(draft = draft) }
     fun profile(id: String, person: Int, profile: Profile) = change(id) {
         if (person == 0) it.copy(first = profile) else it.copy(second = profile)
@@ -59,7 +124,9 @@ class PlanViewModel(private val repository: SessionRepository) : ViewModel() {
         val result = Matching.prepare(Catalogue.all, settings, session.first, session.second)
         return session.copy(stage = Stage.EXPLORE, editing = false,
             candidates = result.candidates, eligibleCount = result.eligibleCount,
-            firstSelections = emptySet(), secondSelections = emptySet())
+            firstSelections = emptySet(), secondSelections = emptySet(),
+            roundToken = UUID.randomUUID().toString(),
+            personalisationNotice = if (result.candidates.isEmpty()) null else "Your plans are ready to explore together.")
     }
     fun continueSetup(id: String) = change(id) {
         requireNotNull(it.draft.validated())
@@ -80,7 +147,12 @@ class PlanViewModel(private val repository: SessionRepository) : ViewModel() {
     fun stage(id: String, stage: Stage) = change(id) { it.copy(stage = stage) }
     fun startChoices(id: String) {
         lockChoices()
-        change(id) { require(it.candidates.isNotEmpty()); it.copy(stage = Stage.HANDOVER_FIRST) }
+        val interrupted = cancelPersonalisation(id)
+        change(id) {
+            require(it.candidates.isNotEmpty())
+            it.copy(stage = Stage.HANDOVER_FIRST, roundToken = null,
+                personalisationNotice = if (interrupted) "You've kept these ready-made plans for this round." else it.personalisationNotice)
+        }
     }
     fun unlock(id: String, person: Int) {
         _state.update { it.copy(unlockedSession = id) }
@@ -106,10 +178,11 @@ class PlanViewModel(private val repository: SessionRepository) : ViewModel() {
     }
     fun edit(id: String, target: Stage) {
         lockChoices()
+        cancelPersonalisation(id)
         change(id) {
             require(it.saved == null)
             it.copy(stage = target, editing = true, candidates = emptyList(), eligibleCount = 0,
-                firstSelections = emptySet(), secondSelections = emptySet())
+                firstSelections = emptySet(), secondSelections = emptySet(), roundToken = null, personalisationNotice = null)
         }
     }
     fun save(id: String, templateId: String) = change(id) {
