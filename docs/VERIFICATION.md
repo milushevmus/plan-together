@@ -207,7 +207,7 @@ pre-21-October database: legacy JSON compatibility relies on additive nullable
 defaults and unchanged Room/aggregate version 1; an old-device database replay
 was not performed in this increment.
 
-### Live Groq status and remaining limits
+### Initial Groq readiness checks on 21 October
 
 Implemented configurable Groq REST/JSON-object adapter from current official
 sources, with bounded request time/output, cancellation and no automatic retry.
@@ -225,13 +225,11 @@ Ran both local and container readiness probes:
 docker compose run --rm --no-deps backend python -m app.check_groq
 ```
 
-Both exited **2**, reporting that local `GROQ_API_KEY` and `GROQ_MODEL` were not
-configured; **no live request was sent**. Real credentials, current account model
-access, actual limits and live output quality remain unverified. The probe checks
-authenticated active models and reports observed rate-limit headers when configured;
-other account limits still need checking in Groq Console. Public tables and mocked
-HTTP results are not account/live evidence. Next: configure ignored local `.env`,
-run the probe, then review a few actual model-labelled app outputs together.
+Both exited **2** because local `GROQ_API_KEY` and `GROQ_MODEL` were missing at
+the time. On 5 November, the authenticated probe returned `LIVE_AI` with
+`openai/gpt-oss-20b`, and two new Android rounds displayed the live source.
+The [development log](../DEVELOPMENT_LOG.md#5-november-2026---live-groq-verification)
+records the observed quotas and the emulator results.
 
 The backend/demo/container/Android increment is complete independently of that
 credential requirement. No physical device or user study was performed. Bounding

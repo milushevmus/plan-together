@@ -1,8 +1,8 @@
 # Plan Together: development plan
 
 Prepared: 14 October 2026.
-Updated: 21 October 2026.
-Status: curated Android milestone retained; bounded FastAPI/fake-provider personalisation now works through Docker and Android, with validated framing/interest choices, curated fallback and saved snapshots. Six backend tests, seven Android tests, APK build and lint pass; developer integration walkthrough completed on 21 October. Groq adapter is implemented, but live credentials/model access/account limits and real output review remain unverified.
+Updated: 5 November 2026.
+Status as of 5 November: bounded personalisation works through Docker and Android with validated framing and interest choices, curated fallback and saved snapshots. Six backend tests, eight Android tests, APK build and lint pass. The live Groq probe and two Pixel 10 rounds passed with `openai/gpt-oss-20b`. See the development log for the observed quota and examples.
 Target: approximately two weeks, provisionally 28 October 2026. This is a planning target, not a confirmed university deadline. Weekly availability is not yet specified.
 
 The initial design is documented in [WIREFRAME_BRIEF.md](WIREFRAME_BRIEF.md). [CONTINUE_CHAT_PROMPT.md](CONTINUE_CHAT_PROMPT.md) preserves the 21 October handoff used to begin the now-implemented backend/demo increment. [BUILD_CHAT_PROMPT.md](BUILD_CHAT_PROMPT.md) preserves the pre-implementation handoff. Use the status above, current code and development log for subsequent work; keep this plan authoritative as implementation decisions evolve.
@@ -115,7 +115,7 @@ Exit condition: two people can complete and reopen a saved plan using curated co
 
 ### 4. Add the backend and AI personalisation
 
-Implemented 21 October: small FastAPI service, validated request/response models, deterministic fake provider, configurable Groq adapter, Dockerfile and Docker Compose configuration; six focused backend cases; asynchronous Android integration, truthful labels and persistent snapshots. Docker execution and the app's demo/invalid/unavailable/unreachable paths were exercised. Actual live provider verification remains pending local credentials and account limits; see the precise record in `docs/VERIFICATION.md`.
+Implemented 21 October: small FastAPI service, validated request and response models, deterministic fake provider, configurable Groq adapter, Dockerfile and Docker Compose configuration. Six focused backend cases cover the service. The Android integration runs asynchronously, labels the source and persists snapshots. Docker execution and the app's demo, invalid response, unavailable provider and unreachable backend paths were exercised. The 5 November development log records live Groq verification.
 
 Reject unknown template IDs and conflicting constraint facts. Preserve the session through provider timeouts, rate limits or malformed output; display curated suggestions with an accurate source label. Test failure behaviour with the fake provider rather than depending on live requests.
 

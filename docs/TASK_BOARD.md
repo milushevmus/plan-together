@@ -1,15 +1,14 @@
 # Lightweight task board
 
-Updated 4 November 2026. Keep one main implementation task in Doing.
+Updated 5 November 2026. Keep one main implementation task in Doing.
 
 ## Backlog
 
-- Configure local Groq credentials/model; verify active model and real account limits, then review a few live app outputs together. Adapter exists; live success is unverified.
 - Presentation evidence, slides and rehearsal buffer.
 
 ## Doing
 
-- No active implementation task; Android feedback/copy increments and backend/demo are complete. Live verification awaits local provider configuration.
+- No active implementation task.
 
 ## Review
 
@@ -32,3 +31,4 @@ Updated 4 November 2026. Keep one main implementation task in Doing.
 - 4 November feedback increment: plain Sessions title/subtitle, Settings gear with data explanation and confirmed local deletion, mirrored Back icons across screens, provenance below expanded steps. Eight Android tests pass (including one focused deletion regression), APK/lint pass; separate-package emulator checks covered source expansion, cancellation, deletion/restart and a new session after deletion.
 
 - 4 November copy review: “Make time for each other” home, supportive wording through preferences/handovers/choosing/reveal/completion and plain-language personalisation notices. Full fictional two-person walkthrough completed, including empty choice, no overlap, zero matches, reset, save and completion. Repeated numbered build-output copies isolated by moving CloudDocs build outputs into a checkout-specific local cache.
+- 5 November live Groq check: authenticated model lookup, validated live response and two Pixel 10 rounds with the model shown under expanded steps. Observed quotas and examples are recorded in `DEVELOPMENT_LOG.md`.

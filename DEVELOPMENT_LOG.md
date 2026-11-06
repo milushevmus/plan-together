@@ -140,6 +140,13 @@ Next milestone: initial wireframes and contracts, then a fresh Android applicati
 - The final wording polish passed APK, eight tests and lint again in 33 seconds. Android Studio sync for the verified PlanTogether checkout completed successfully without upgrading dependencies.
 - Completed an actual two-person UI walkthrough in the isolated review package with fictional Alex/Sam: setup and both profiles, both handovers/private turns, zero-choice confirmation, no shared favourites, editing/reset, one-minute zero-match state, restoring time with both profiles kept, a mutual favourite, explicit save, checklist completion and Settings. Captured the screens and visually inspected home, preferences, empty-choice dialog, no-overlap, no-match and completed layouts. Saved two selected screenshots in docs/evidence. No new test suite/framework was added.
 
+## 5 November 2026 - live Groq verification
+
+- Configured the ignored local `.env` for the student's Groq Free account. The authenticated model lookup found `openai/gpt-oss-20b`. One synthetic readiness request passed validation and returned `LIVE_AI`.
+- The live response reported an organisation limit of 1,000 requests per day and 8,000 tokens per minute. The probe did not measure other quota windows.
+- Ran the Docker Compose backend and prepared two rounds with fictional profiles on the Pixel 10 emulator using an isolated debug package built from `fd79fda`. Both displayed `Live AI · Groq (openai/gpt-oss-20b)` below the expanded steps.
+- Photography walk showed a photography focus for Alex and an outdoors focus for Sam. The card showed the original three steps, 45 minutes and EUR 0 total. Paper game mini-match showed a games focus for Nora and no direct interest match for Leo, whose interest was music. The card showed the original three steps, 20 minutes and EUR 0 total.
+
 ## Entry template
 
 - Date and task:
