@@ -4,13 +4,6 @@ A native Android application helping two friends or partners find a small activi
 
 Set shared limits → enter two profiles → explore eligible plans → take turns choosing privately → reveal mutual favourites → save one plan → update its checklist and complete it. Sessions and saved content are stored locally in Room; this milestone needs no network or API key.
 
-## Status and scope
-
-The Android flow is implemented with 15 original activity templates, local Room persistence and bounded backend personalisation. Debug APK build, eight essential Android unit tests, six focused backend tests and Android lint have passed. Docker and the app's demo/fallback integration have been exercised. Actual findings and remaining limits are recorded in [the development log](DEVELOPMENT_LOG.md) and [verification notes](docs/VERIFICATION.md).
-
-Currency is explicitly **EUR** for this milestone. Costs are estimates for **both people together**, stored as integer cents. Activities assume the materials stated in their descriptions; prices and durations are estimates, with no live venue, weather or booking data. [Data and matching rules](docs/DATA_MODEL.md) explain filtering, deterministic ranking, snapshots and resets.
-
-The local FastAPI backend and Android HTTP integration now support deterministic demo personalisation and curated fallback. The provider can only select approved framing and verified interest focuses; original activity facts and steps stay curated. See [the contract](docs/PERSONALISATION_API.md) and [backend runbook](backend/README.md). Live Groq verification is tracked separately in the verification record. There are no accounts, remote invitations, synchronisation or maps. Private turns protect the shared-device UI; they do not secure data against someone inspecting the device/database.
 
 ## Build, test and run
 
@@ -70,10 +63,6 @@ flowchart LR
 
 Android's eight tests cover matching/budget boundaries, ranking/distinctness/shortages, truthful relevance, exact mutual intersection and deletion waiting for in-progress storage writes without restoring removed sessions. Six focused backend cases cover valid output, conflicting/unapproved content, malformed output, provider failure/timeout/rate limit/cancellation, the wired HTTP validation boundary and Groq adapter error mapping using synthetic HTTP. There are no automated Room or Compose UI tests. The main flow, privacy, alternate states and restart persistence use a brief emulator walkthrough.
 
-## Product wording
-
-The English interface invites friends and partners to make time for each other, with short, supportive guidance throughout setup, handovers, choosing, reveal and completion. No-match and zero-choice states avoid pressure; controls still explain their concrete action. Data deletion, hard limits and demo/live/fallback provenance remain explicit. Stored candidate and saved-plan snapshots are retained; new runtime notices apply to newly prepared rounds.
-
 ## Local data and settings
 
 Open the gear icon on Sessions to read what stays on the device and choose **Delete all local data**. A confirmation explains that all sessions, both profiles and choices, saved plans and checklist progress will be permanently removed. Cancel keeps them. Deletion cancels and joins pending personalisation jobs before clearing the stored aggregates; a new session can then be created normally. Navigation uses Material 3 icon buttons; candidate provenance is shown beneath expanded steps.
@@ -83,7 +72,3 @@ Open the gear icon on Sessions to read what stays on the device and choose **Del
 From the repository root, run `docker compose up --build -d --wait`. Debug Android builds call `http://10.0.2.2:8000` (the emulator's host alias) on newly prepared rounds. No API key is needed. Provider output is visibly labelled **Demo personalisation · fake provider**, never live AI. Stopping the service leaves curated planning usable. While checking personalisation, **Continue with curated plans** freezes that round immediately.
 
 Only debug resources permit HTTP to the emulator host alias and loopback. Release builds default to curated-only operation; a configured release backend must use HTTPS. Device forwarding, provider failure modes, Python setup and environment configuration are documented in [backend/README.md](backend/README.md).
-
-## Project record
-
-[Development plan](DEVELOPMENT_PLAN.md) is the scope/acceptance source of truth. [Development log](DEVELOPMENT_LOG.md) records actual work and obstacles. [Wireframe brief](WIREFRAME_BRIEF.md) preserves the initial interaction baseline. The repository is rooted in `plan-together/`; sibling university examination files and unrelated branding remain outside it. Secrets, local SDK/IDE configuration and build outputs are ignored.
