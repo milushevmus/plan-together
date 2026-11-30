@@ -28,9 +28,18 @@ async def main() -> int:
         provider = GroqProvider(key, model)
         request = PersonaliseRequest.model_validate({
             "version": 1, "participants": [{"interests": ["PHOTOGRAPHY"]}, {"interests": ["OUTDOORS"]}],
-            "candidates": [{"id": "photo-walk", "minutes": 45, "costCents": 0,
-                            "currency": "EUR", "setting": "OUTDOORS", "intensity": "LIGHT",
-                            "interests": ["PHOTOGRAPHY", "OUTDOORS"], "categories": ["WALKING"]}]})
+            "candidates": [
+                {"id": "photo-walk", "minutes": 45, "costCents": 0,
+                 "currency": "EUR", "setting": "OUTDOORS", "intensity": "LIGHT",
+                 "interests": ["PHOTOGRAPHY", "OUTDOORS"], "categories": ["WALKING"]},
+                {"id": "cloud-pause", "minutes": 15, "costCents": 0,
+                 "currency": "EUR", "setting": "OUTDOORS", "intensity": "GENTLE",
+                 "interests": ["OUTDOORS", "CONVERSATION"], "categories": ["CONVERSATION"]},
+                {"id": "observation-game", "minutes": 30, "costCents": 0,
+                 "currency": "EUR", "setting": "OUTDOORS", "intensity": "LIGHT",
+                 "interests": ["CREATIVITY", "OUTDOORS", "GAMES"], "categories": ["WALKING", "GAMES"]},
+            ],
+        })
         result = await personalise(request, provider)
         print(json.dumps({"model": model, "source": result.source, "reason": result.reason,
                           "observed_rate_limit_headers": provider.limits}, indent=2))

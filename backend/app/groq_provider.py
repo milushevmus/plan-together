@@ -31,17 +31,25 @@ class GroqProvider:
     async def generate(self, request: PersonaliseRequest) -> str:
         if not self._api_key or not re.fullmatch(r"[A-Za-z0-9./_-]{1,100}", self.model):
             raise RuntimeError("Groq is not configured")
+        payload = {
+            "model": self.model,
+            "messages": [
+                {"role": "system", "content": SYSTEM_PROMPT},
+                {"role": "user", "content": request.model_dump_json()},
+            ],
+            "response_format": {"type": "json_object"},
+            "max_completion_tokens": 512,
+        }
+        if self.model in {"openai/gpt-oss-20b", "openai/gpt-oss-120b"}:
+            # The limit includes reasoning tokens. Leave room for all three choices.
+            payload.update(reasoning_effort="low", include_reasoning=False, max_completion_tokens=1024)
         try:
             # One attempt, no SDK retries; service.wait_for is the overall deadline.
             async with httpx.AsyncClient(timeout=httpx.Timeout(3.5, connect=1.5),
                                          transport=self._transport, trust_env=False) as client:
                 async with client.stream("POST", f"{BASE_URL}/chat/completions",
                                          headers={"Authorization": f"Bearer {self._api_key}"},
-                                         json={"model": self.model,
-                                               "messages": [{"role": "system", "content": SYSTEM_PROMPT},
-                                                            {"role": "user", "content": request.model_dump_json()}],
-                                               "response_format": {"type": "json_object"},
-                                               "max_completion_tokens": 512}) as response:
+                                         json=payload) as response:
                     self.limits = {k: v for k, v in response.headers.items()
                                    if k.startswith("x-ratelimit-") or k == "retry-after"}
                     if response.status_code == 429:

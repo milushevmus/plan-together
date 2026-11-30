@@ -118,3 +118,18 @@ class PersonalisationTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(result.reason, "timeout")
         missing = await personalise(request(), GroqProvider("", ""))
         self.assertEqual(missing.reason, "provider_unavailable")
+
+    async def test_gpt_oss_reserves_completion_tokens_for_reasoning(self):
+        model = "openai/gpt-oss-20b"
+        content = await FakeProvider().generate(request())
+
+        def complete(http_request):
+            payload = json.loads(http_request.content)
+            self.assertEqual(payload["reasoning_effort"], "low")
+            self.assertFalse(payload["include_reasoning"])
+            self.assertEqual(payload["max_completion_tokens"], 1024)
+            return httpx.Response(200, json={"model": model, "choices": [
+                {"finish_reason": "stop", "message": {"content": content}}]})
+
+        provider = GroqProvider("test-placeholder", model, httpx.MockTransport(complete))
+        self.assertEqual(await provider.generate(request()), content)
