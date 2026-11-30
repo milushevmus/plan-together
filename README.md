@@ -16,13 +16,11 @@ Set shared limits → enter two profiles → explore eligible plans → take tur
    ./gradlew :app:testDebugUnitTest :app:lintDebug
    ```
 
-   On this Mac, Android Studio's JDK can be selected for one command with:
+   On Mac, Android Studio's JDK can be selected for one command with:
 
    ```sh
    JAVA_HOME='/Applications/Android Studio.app/Contents/jbr/Contents/Home' ./gradlew :app:assembleDebug
    ```
-
-   Recheck that path's version after Studio updates: on 21 October it contains JDK 25.0.3, which passed the recorded build; the historical 19 October setup used JDK 21.0.10. Pinned project dependencies were not upgraded. Earlier CloudDocs output stalled or acquired numbered duplicate files. Builds from a CloudDocs checkout now write generated classes/resources and reports into `~/Library/Caches/PlanTogether/<checkout-id>/`, while keeping the source in this folder. Ordinary checkouts keep the standard Gradle build directories.
 
 4. Start an emulator or connect an Android device. Select it in Android Studio and run `app`, or use:
 
@@ -30,8 +28,6 @@ Set shared limits → enter two profiles → explore eligible plans → take tur
    ./gradlew :app:installDebug
    adb shell am start -n com.plantogether/.MainActivity
    ```
-
-On 4 November, cleaning removed 73 numbered class copies, but numbered resource copies later returned to the synced output folder. `android/build.gradle.kts` therefore redirects build outputs for CloudDocs checkouts to a local cache, keyed by the checkout's canonical path. This also applies when building from Android Studio; sync the Gradle project after this configuration change. Old `android/app/build/` artifacts from this workspace are no longer the active outputs. `:app:clean` clears the active generated module output and keeps installed app sessions.
 
 For ordinary checkouts, the APK is `android/app/build/outputs/apk/debug/app-debug.apk`, test reports are in `android/app/build/reports/tests/testDebugUnitTest/`, and lint's report is `android/app/build/reports/lint-results-debug.html`. For a CloudDocs checkout, replace `android/app/build/` with `~/Library/Caches/PlanTogether/<checkout-id>/app/`. Android Studio's Gradle model uses that location after sync. These files are generated and stay outside Git. First-time builds require access to Google Maven, Maven Central and Gradle's distribution service. Gradle 9.7.0 is pinned with its official SHA-256 checksum; dependency versions are explicit in the Gradle files. See [technical sources and compatibility decisions](docs/SOURCES.md).
 
